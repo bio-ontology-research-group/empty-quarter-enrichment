@@ -1,0 +1,14 @@
+focal	module	name	references	reference_max_step_fraction	focal_complete_strict	reference_complete_lenient	reported_QC_references	reported_QC_reference_complete	gene_level_disposition
+C-27.9	M00001	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate	5	0.8888888888888888	True	0	5	0	Ambiguous PfkB-family specificity (Bakta/eggNOG conflict); no glycolysis capability contrast
+C-27.9	M00033	Ectoine biosynthesis, aspartate => ectoine	5	0.4	True	0	5	0	EctABC locus supported; secondary-replicon context followed up; selected references only
+C-27.9	ProP	Proline/betaine uptake transporter	5	0.0	True	5	5	0	Threshold-sensitive: all five references detected at 0.8
+D13_ont.15	BCCT	Betaine/carnitine/choline transporter-family nomination	6	0.0	False	0	4	0	Single-family hit fails focal 1.1 threshold
+D16_ont.3	KdpABC	KdpABC potassium transporter core	5	0.0	True	0	0	0	Probable frameshifted kdpA pseudogene; excluded from intact-system interpretation
+D16_ont.3	M00001	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate	5	0.7777777777777778	True	0	0	0	Different missing reference housekeeping steps; unresolved sensitivity/completeness
+D16_ont.3	M00004	Pentose phosphate pathway (Pentose phosphate cycle)	5	0.6666666666666666	False	0	0	0	Fails focal 1.1 threshold
+D16_ont.3	M00006	Pentose phosphate pathway, oxidative phase, glucose-6P => ribulose-5P	5	0.0	True	0	0	0	zwf/gnd genomic candidates; divergent MAG-only reference panel limits absence interpretation
+D16_ont.3	M00009	Citrate cycle (TCA cycle, Krebs cycle)	5	0.875	False	4	0	0	Threshold-sensitive: four references detected at 0.8
+D16_ont.3	M00579	Phosphate acetyltransferase-acetate kinase pathway, acetyl-CoA => acetate	5	0.5	False	0	0	0	Fails focal 1.1 threshold
+D25_ont.9	BCCT	Betaine/carnitine/choline transporter-family nomination	5	0.0	True	0	2	0	Single transporter-family nomination; specificity unresolved
+NaB-G.1	KdpABC	KdpABC potassium transporter core	5	0.0	True	0	1	0	Intact predicted local genes; divergent reference panel limits absence interpretation
+P-G.22	ProU	Glycine-betaine/proline ABC transport components	5	0.0	True	0	3	0	Additional ProU/OpuA-type cluster; OpuB/OpuC-type uptake also in focal and one reference

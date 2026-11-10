@@ -1,0 +1,37 @@
+coding_scheme	sub_experiment	comparison	module_id	is_prespecified_cognate	total_strains_in_subexp	informative_families_count	informative_families	cmh_or_pooled	cmh_p_value	cmh_test_statistic	perm_mean_difference_observed	perm_within_family_p_value
+PRIMARY_EXCLUSION	60B	OrganicAcid_vs_Saccharide	M00012	True	70	2	Halomonadaceae;Paenibacillaceae	3.6666666666666665	0.37109336952269756	0.8000000000000002	-0.05833333333333335	0.9446055394460554
+PRIMARY_EXCLUSION	60B	OrganicAcid_vs_Saccharide	M00001	True	70	2	Microbacteriaceae;Sphingomonadaceae	inf	0.3621255394916624	0.8305084745762714	0.0	1.0
+PRIMARY_EXCLUSION	60B	OrganicAcid_vs_Saccharide	M00004	True	70	4	Halomonadaceae;Microbacteriaceae;Paenibacillaceae;Pseudomonadaceae	1.8695652173913042	0.5257986693985972	0.40250447227191405	0.06666666666666665	0.47635236476352366
+PRIMARY_EXCLUSION	60B	OrganicAcid_vs_Saccharide	M00008	True	70	1	Sphingomonadaceae	inf	1.0	inf	0.025000000000000022	1.0
+PRIMARY_EXCLUSION	60B	OrganicAcid_vs_Saccharide	M00854	True	70	3	Aeromonadaceae;Paenibacillaceae;Rhizobiaceae	3.416666666666666	0.2893098022245375	1.1228304405874503	0.0	1.0
+PRIMARY_EXCLUSION	60B	OrganicAcid_vs_Saccharide	M00855	True	70	2	Aeromonadaceae;Pseudomonadaceae	1.8333333333333335	0.6597738265121738	0.1937984496124032	0.0	1.0
+PRIMARY_EXCLUSION	60B	OrganicAcid_vs_Saccharide	M00631	False	70	0	None (trait invariant across shared families)	nan	1.0	nan	-0.07499999999999998	1.0
+PRIMARY_EXCLUSION	60A	Aromatic_vs_Basal	M00568	True	50	1	Pseudomonadaceae	0.0	1.0	0.0	-0.08571428571428572	0.5012498750124987
+PRIMARY_EXCLUSION	60A	Aromatic_vs_Basal	M00569	True	50	0	None (trait invariant across shared families)	nan	1.0	nan	0.06666666666666667	1.0
+PRIMARY_EXCLUSION	60A	Aromatic_vs_Basal	M00568_or_M00569	True	50	1	Pseudomonadaceae	0.0	1.0	0.0	-0.01904761904761905	1.0
+PRIMARY_EXCLUSION	60A	Aromatic_vs_Basal	M00551	True	50	0	None (trait invariant across shared families)	nan	1.0	nan	-0.08571428571428572	1.0
+PRIMARY_EXCLUSION	60A	Aromatic_vs_Basal	M00878	False	50	0	None (trait invariant across shared families)	nan	1.0	nan	0.0	1.0
+SENSITIVITY_OLDER_LB_TRUE	60B	OrganicAcid_vs_Saccharide	M00012	True	70	2	Halomonadaceae;Paenibacillaceae	3.6666666666666665	0.37109336952269756	0.8000000000000002	-0.05833333333333335	0.9446055394460554
+SENSITIVITY_OLDER_LB_TRUE	60B	OrganicAcid_vs_Saccharide	M00001	True	70	2	Microbacteriaceae;Sphingomonadaceae	inf	0.3621255394916624	0.8305084745762714	0.0	1.0
+SENSITIVITY_OLDER_LB_TRUE	60B	OrganicAcid_vs_Saccharide	M00004	True	70	4	Halomonadaceae;Microbacteriaceae;Paenibacillaceae;Pseudomonadaceae	1.8695652173913042	0.5257986693985972	0.40250447227191405	0.06666666666666665	0.47635236476352366
+SENSITIVITY_OLDER_LB_TRUE	60B	OrganicAcid_vs_Saccharide	M00008	True	70	1	Sphingomonadaceae	inf	1.0	inf	0.025000000000000022	1.0
+SENSITIVITY_OLDER_LB_TRUE	60B	OrganicAcid_vs_Saccharide	M00854	True	70	3	Aeromonadaceae;Paenibacillaceae;Rhizobiaceae	3.416666666666666	0.2893098022245375	1.1228304405874503	0.0	1.0
+SENSITIVITY_OLDER_LB_TRUE	60B	OrganicAcid_vs_Saccharide	M00855	True	70	2	Aeromonadaceae;Pseudomonadaceae	1.8333333333333335	0.6597738265121738	0.1937984496124032	0.0	1.0
+SENSITIVITY_OLDER_LB_TRUE	60B	OrganicAcid_vs_Saccharide	M00631	False	70	0	None (trait invariant across shared families)	nan	1.0	nan	-0.07499999999999998	1.0
+SENSITIVITY_OLDER_LB_TRUE	60A	Aromatic_vs_Basal	M00568	True	59	1	Pseudomonadaceae	0.3333333333333333	1.0	0.3333333333333333	-0.0023809523809523864	1.0
+SENSITIVITY_OLDER_LB_TRUE	60A	Aromatic_vs_Basal	M00569	True	59	0	None (trait invariant across shared families)	nan	1.0	nan	0.041666666666666664	1.0
+SENSITIVITY_OLDER_LB_TRUE	60A	Aromatic_vs_Basal	M00568_or_M00569	True	59	1	Pseudomonadaceae	0.3333333333333333	1.0	0.3333333333333333	0.039285714285714285	0.9313068693130687
+SENSITIVITY_OLDER_LB_TRUE	60A	Aromatic_vs_Basal	M00551	True	59	1	Pseudomonadaceae	inf	1.0	inf	-0.0023809523809523864	1.0
+SENSITIVITY_OLDER_LB_TRUE	60A	Aromatic_vs_Basal	M00878	False	59	0	None (trait invariant across shared families)	nan	1.0	nan	0.0	1.0
+SENSITIVITY_RESEQ_LB_FALSE	60B	OrganicAcid_vs_Saccharide	M00012	True	70	2	Halomonadaceae;Paenibacillaceae	3.6666666666666665	0.37109336952269756	0.8000000000000002	-0.05833333333333335	0.9446055394460554
+SENSITIVITY_RESEQ_LB_FALSE	60B	OrganicAcid_vs_Saccharide	M00001	True	70	2	Microbacteriaceae;Sphingomonadaceae	inf	0.3621255394916624	0.8305084745762714	0.0	1.0
+SENSITIVITY_RESEQ_LB_FALSE	60B	OrganicAcid_vs_Saccharide	M00004	True	70	4	Halomonadaceae;Microbacteriaceae;Paenibacillaceae;Pseudomonadaceae	1.8695652173913042	0.5257986693985972	0.40250447227191405	0.06666666666666665	0.47635236476352366
+SENSITIVITY_RESEQ_LB_FALSE	60B	OrganicAcid_vs_Saccharide	M00008	True	70	1	Sphingomonadaceae	inf	1.0	inf	0.025000000000000022	1.0
+SENSITIVITY_RESEQ_LB_FALSE	60B	OrganicAcid_vs_Saccharide	M00854	True	70	3	Aeromonadaceae;Paenibacillaceae;Rhizobiaceae	3.416666666666666	0.2893098022245375	1.1228304405874503	0.0	1.0
+SENSITIVITY_RESEQ_LB_FALSE	60B	OrganicAcid_vs_Saccharide	M00855	True	70	2	Aeromonadaceae;Pseudomonadaceae	1.8333333333333335	0.6597738265121738	0.1937984496124032	0.0	1.0
+SENSITIVITY_RESEQ_LB_FALSE	60B	OrganicAcid_vs_Saccharide	M00631	False	70	0	None (trait invariant across shared families)	nan	1.0	nan	-0.07499999999999998	1.0
+SENSITIVITY_RESEQ_LB_FALSE	60A	Aromatic_vs_Basal	M00568	True	50	1	Pseudomonadaceae	0.0	1.0	0.0	-0.08571428571428572	0.5012498750124987
+SENSITIVITY_RESEQ_LB_FALSE	60A	Aromatic_vs_Basal	M00569	True	50	0	None (trait invariant across shared families)	nan	1.0	nan	0.06666666666666667	1.0
+SENSITIVITY_RESEQ_LB_FALSE	60A	Aromatic_vs_Basal	M00568_or_M00569	True	50	1	Pseudomonadaceae	0.0	1.0	0.0	-0.01904761904761905	1.0
+SENSITIVITY_RESEQ_LB_FALSE	60A	Aromatic_vs_Basal	M00551	True	50	0	None (trait invariant across shared families)	nan	1.0	nan	-0.08571428571428572	1.0
+SENSITIVITY_RESEQ_LB_FALSE	60A	Aromatic_vs_Basal	M00878	False	50	0	None (trait invariant across shared families)	nan	1.0	nan	0.0	1.0

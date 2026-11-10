@@ -1,0 +1,10 @@
+genome	ectABC	kdpABC_KOs	zwf_gnd	K16370	kdpA_hits	kdpA_amino_acid_lengths	kdpA_hmm_intervals
+C-13.2	True	True	False	True	1	567	118-682
+C-21.1	False	True	True	False	2	334;209	122-437;470-677
+C-23.8	True	True	False	True	1	567	118-682
+C-27.9	True	True	False	True	1	567	118-682
+D13_ont.30	True	True	False	True	1	567	118-682
+D13_ont.6	False	True	True	False	2	334;209	122-437;470-677
+D13_pb.3	False	True	True	False	2	334;209	122-437;470-677
+D16_ont.3	False	True	True	False	2	334;209	122-437;470-677
+D16_pb.15	False	True	True	False	2	334;209	122-437;470-677

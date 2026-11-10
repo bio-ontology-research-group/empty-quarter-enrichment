@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-13",
+  "author": "Robert Hoehndorf",
+  "source": "User confirmation in task conversation",
+  "verbatim": "These were likely resequencing, the enrichment names identify the culture. The sequenced cultures received the listed substrate and optional LB.",
+  "interpretation": {
+    "culture_identifier": "Exact recorded enrichment name",
+    "duplicate_folders": "Likely resequencing of the same named culture; passage/library details unresolved",
+    "medium_use": "Listed substrates and listed optional LB received by sequenced cultures, per author confirmation",
+    "salt": "Preserve recorded ranges; actual concentrations unresolved",
+    "remaining_gaps": [
+      "Passage and transfer history",
+      "Sole-carbon growth or washout",
+      "Library-specific provenance for all historical inputs",
+      "Calibrated cohort-wide abundance"
+    ]
+  },
+  "original_recipe_table_sha256": "e4c21c5916726822bb6a72383c308553f723d1215601afdd6632fc66e96b68a6"
+}

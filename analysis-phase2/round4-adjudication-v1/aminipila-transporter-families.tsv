@@ -1,0 +1,73 @@
+genome	origin	focal	threshold_ratio	module	name	steps	complete_lower	complete_upper	fraction_lower	fraction_upper	step_lower	step_upper
+P-G.22	enrichment	True	0.8	ProU	Glycine-betaine/proline ABC transport components	1	True	True	1.0	1.0	1	1
+P-G.22	enrichment	True	0.8	OpuA	Osmoprotectant ABC transport components	1	True	True	1.0	1.0	1	1
+P-G.22	enrichment	True	0.8	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+P-G.22	enrichment	True	0.8	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCA_002455605.1	reference	False	0.8	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCA_002455605.1	reference	False	0.8	OpuA	Osmoprotectant ABC transport components	1	True	True	1.0	1.0	1	1
+GCA_002455605.1	reference	False	0.8	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCA_002455605.1	reference	False	0.8	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	0.8	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	0.8	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	0.8	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	0.8	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	0.8	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	0.8	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	0.8	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	0.8	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	0.8	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	0.8	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	0.8	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	0.8	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	0.8	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	0.8	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	0.8	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	0.8	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+P-G.22	enrichment	True	1.0	ProU	Glycine-betaine/proline ABC transport components	1	True	True	1.0	1.0	1	1
+P-G.22	enrichment	True	1.0	OpuA	Osmoprotectant ABC transport components	1	True	True	1.0	1.0	1	1
+P-G.22	enrichment	True	1.0	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+P-G.22	enrichment	True	1.0	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCA_002455605.1	reference	False	1.0	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCA_002455605.1	reference	False	1.0	OpuA	Osmoprotectant ABC transport components	1	True	True	1.0	1.0	1	1
+GCA_002455605.1	reference	False	1.0	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCA_002455605.1	reference	False	1.0	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	1.0	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	1.0	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	1.0	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	1.0	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	1.0	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	1.0	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	1.0	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	1.0	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	1.0	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	1.0	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	1.0	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	1.0	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	1.0	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	1.0	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	1.0	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	1.0	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+P-G.22	enrichment	True	1.1	ProU	Glycine-betaine/proline ABC transport components	1	True	True	1.0	1.0	1	1
+P-G.22	enrichment	True	1.1	OpuA	Osmoprotectant ABC transport components	1	True	True	1.0	1.0	1	1
+P-G.22	enrichment	True	1.1	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+P-G.22	enrichment	True	1.1	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCA_002455605.1	reference	False	1.1	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCA_002455605.1	reference	False	1.1	OpuA	Osmoprotectant ABC transport components	1	True	True	1.0	1.0	1	1
+GCA_002455605.1	reference	False	1.1	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCA_002455605.1	reference	False	1.1	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	1.1	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	1.1	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	1.1	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_004103735.1	reference	False	1.1	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	1.1	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	1.1	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	1.1	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_010120715.1	reference	False	1.1	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	1.1	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	1.1	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	1.1	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_032051575.1	reference	False	1.1	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	1.1	ProU	Glycine-betaine/proline ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	1.1	OpuA	Osmoprotectant ABC transport components	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	1.1	ProP	Proline/betaine uptake transporter	1	False	False	0.0	0.0	0	0
+GCF_963524205.1	reference	False	1.1	BCCT	Betaine/carnitine/choline transporter-family nomination	1	False	False	0.0	0.0	0	0

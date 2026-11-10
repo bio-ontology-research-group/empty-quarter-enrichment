@@ -1,0 +1,6 @@
+locus_id	platform	genome	contig	region	feature_description	gap_or_site_span	overlapping_reads	spanning_reads	mean_depth	min_depth	max_depth	mean_base_qual	mean_mapq
+D16_pb15_kdpA_gap	PacBio_HiFi	D16_pb.15	contig_156	contig_156:1819850-1819915	kdpA 32-bp intergenic noncoding spacer	1819866..1819897 (32 bp)	70	69	69.52	69	70	38.35	60.0
+D16_pb15_malQ_site	PacBio_HiFi	D16_pb.15	contig_156	contig_156:2627200-2627260	malQ intact site corresponding to the extra ONT G	2627234..2627236 (0 bp)	64	64	64.0	64	64	37.96	60.0
+D16_ont3_kdpA_gap	ONT	D16_ont.3	contig_401	contig_401:1194165-1194230	kdpA 32-bp intergenic noncoding spacer in ONT	1194182..1194213 (32 bp)	87	87	87.0	87	87	35.7	59.54
+D16_ont3_malQ_site	ONT	D16_ont.3	contig_401	contig_401:2001530-2001580	malQ extra G in ONT (local GG versus HiFi G; sequence context in S42)	2001554..2001554 (1 bp)	67	66	65.84	62	67	29.06	60.0
+D16_pb20_ppgK_gap	PacBio_HiFi	D16_pb.20	contig_49	contig_49:964530-964600	ppgK 26-bp intergenic gap in Demequina sediminis	964553..964578 (26 bp)	19	17	18.03	17	19	38.34	60.0

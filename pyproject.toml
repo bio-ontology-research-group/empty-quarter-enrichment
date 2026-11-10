@@ -1,0 +1,13 @@
+[project]
+name = "empty-quarter-enrichment-reproducibility"
+version = "1.0.0"
+description = "Reproducibility bundle for Genomic organization of osmotic-homeostasis systems in bacteria recovered from Empty Quarter enrichments"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "pandas==2.3.3",
+    "statsmodels==0.14.6",
+    "matplotlib==3.10.7",
+    "biopython==1.86",
+]

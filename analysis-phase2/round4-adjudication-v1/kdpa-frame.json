@@ -1,0 +1,112 @@
+{
+ "C-21.1": {
+  "strand": "-1",
+  "n_orf_nt": 1005,
+  "c_orf_start_offset_nt": 1037,
+  "c_frame_relative_to_n": 2,
+  "intergenic_nt": 32,
+  "n_frame_first_stop_nt": 1002,
+  "c_frame_open_upstream_from_nt": 920,
+  "overlap_of_open_frames_nt": 82,
+  "fused_length_aa_if_single_indel": 555,
+  "hmm_intervals": [
+   [
+    "122",
+    "437"
+   ],
+   [
+    "470",
+    "677"
+   ]
+  ],
+  "region_sha256": "17eb4cf31b1cb7024a2ba6fc8d260eb68c3bf30dfef18a88276ef5d286746a9a"
+ },
+ "D13_ont.6": {
+  "strand": "1",
+  "n_orf_nt": 1005,
+  "c_orf_start_offset_nt": 1037,
+  "c_frame_relative_to_n": 2,
+  "intergenic_nt": 32,
+  "n_frame_first_stop_nt": 1002,
+  "c_frame_open_upstream_from_nt": 920,
+  "overlap_of_open_frames_nt": 82,
+  "fused_length_aa_if_single_indel": 555,
+  "hmm_intervals": [
+   [
+    "122",
+    "437"
+   ],
+   [
+    "470",
+    "677"
+   ]
+  ],
+  "region_sha256": "17eb4cf31b1cb7024a2ba6fc8d260eb68c3bf30dfef18a88276ef5d286746a9a"
+ },
+ "D13_pb.3": {
+  "strand": "1",
+  "n_orf_nt": 1005,
+  "c_orf_start_offset_nt": 1037,
+  "c_frame_relative_to_n": 2,
+  "intergenic_nt": 32,
+  "n_frame_first_stop_nt": 1002,
+  "c_frame_open_upstream_from_nt": 920,
+  "overlap_of_open_frames_nt": 82,
+  "fused_length_aa_if_single_indel": 555,
+  "hmm_intervals": [
+   [
+    "122",
+    "437"
+   ],
+   [
+    "470",
+    "677"
+   ]
+  ],
+  "region_sha256": "17eb4cf31b1cb7024a2ba6fc8d260eb68c3bf30dfef18a88276ef5d286746a9a"
+ },
+ "D16_ont.3": {
+  "strand": "-1",
+  "n_orf_nt": 1005,
+  "c_orf_start_offset_nt": 1037,
+  "c_frame_relative_to_n": 2,
+  "intergenic_nt": 32,
+  "n_frame_first_stop_nt": 1002,
+  "c_frame_open_upstream_from_nt": 920,
+  "overlap_of_open_frames_nt": 82,
+  "fused_length_aa_if_single_indel": 555,
+  "hmm_intervals": [
+   [
+    "122",
+    "437"
+   ],
+   [
+    "470",
+    "677"
+   ]
+  ],
+  "region_sha256": "17eb4cf31b1cb7024a2ba6fc8d260eb68c3bf30dfef18a88276ef5d286746a9a"
+ },
+ "D16_pb.15": {
+  "strand": "-1",
+  "n_orf_nt": 1005,
+  "c_orf_start_offset_nt": 1037,
+  "c_frame_relative_to_n": 2,
+  "intergenic_nt": 32,
+  "n_frame_first_stop_nt": 1002,
+  "c_frame_open_upstream_from_nt": 920,
+  "overlap_of_open_frames_nt": 82,
+  "fused_length_aa_if_single_indel": 555,
+  "hmm_intervals": [
+   [
+    "122",
+    "437"
+   ],
+   [
+    "470",
+    "677"
+   ]
+  ],
+  "region_sha256": "17eb4cf31b1cb7024a2ba6fc8d260eb68c3bf30dfef18a88276ef5d286746a9a"
+ }
+}

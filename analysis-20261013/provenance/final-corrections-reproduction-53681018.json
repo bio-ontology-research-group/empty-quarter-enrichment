@@ -1,0 +1,48 @@
+{
+  "files": [
+    {
+      "file": "reference-annotation-v1/summary-v3/genome-module-matrix.tsv",
+      "byte_identical": true,
+      "scientifically_equivalent": true,
+      "max_rho_roundoff": 0.0,
+      "source_sha256": "23d6f6245022cad82b005e14ebbbcf93b1a2e02e48cfe54407115f02163861e8",
+      "fresh_sha256": "23d6f6245022cad82b005e14ebbbcf93b1a2e02e48cfe54407115f02163861e8"
+    },
+    {
+      "file": "reference-annotation-v1/summary-v3/descriptive-contrasts.tsv",
+      "byte_identical": true,
+      "scientifically_equivalent": true,
+      "max_rho_roundoff": 0.0,
+      "source_sha256": "a456d445a166be1750e85030e22f89ba22921b14d36c2a271cec83d2dbbe5a62",
+      "fresh_sha256": "a456d445a166be1750e85030e22f89ba22921b14d36c2a271cec83d2dbbe5a62"
+    },
+    {
+      "file": "reference-annotation-v1/summary-v3/power-scenarios.tsv",
+      "byte_identical": true,
+      "scientifically_equivalent": true,
+      "max_rho_roundoff": 0.0,
+      "source_sha256": "57eb304f25d61c2c96cc7e2b356ffa397b94994461b04405d8158072f808781a",
+      "fresh_sha256": "57eb304f25d61c2c96cc7e2b356ffa397b94994461b04405d8158072f808781a"
+    },
+    {
+      "file": "recovery-metadata-sensitivity-v1/endpoint-tests.tsv",
+      "byte_identical": false,
+      "scientifically_equivalent": true,
+      "max_rho_roundoff": 5.551115123125783e-17,
+      "source_sha256": "8dc08e035c3ceed893df09071d49f5fc9732a5c337aa11fa2f7b4ef0094f710b",
+      "fresh_sha256": "83bf9a9d97e7e3dcd6ea6255a54efea58e3f68bdac163a504771427d5adadac8"
+    },
+    {
+      "file": "recovery-metadata-sensitivity-v1/cross-prefix-components.tsv",
+      "byte_identical": true,
+      "scientifically_equivalent": true,
+      "max_rho_roundoff": 0.0,
+      "source_sha256": "b9cae6ee79f763144bd6f4cf05b8a44a0e02e2b6c1936880caf10e54ec54e79e",
+      "fresh_sha256": "b9cae6ee79f763144bd6f4cf05b8a44a0e02e2b6c1936880caf10e54ec54e79e"
+    }
+  ],
+  "all_scientifically_equivalent": true,
+  "independent_BH_check": "scipy.stats.false_discovery_control",
+  "tolerance": "Only rho allows <=1e-14; all counts, IDs, p/q values and other fields exact",
+  "scope": "Final corrected summary and exploratory sensitivity, from pinned intermediate tables"
+}

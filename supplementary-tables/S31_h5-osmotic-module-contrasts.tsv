@@ -1,0 +1,14 @@
+category	module	name	focal_prevalence	ref_prevalence_mean	mean_diff	ci95_t	pos_diffs	neg_diffs	zero_diffs	t_stat	p_t	p_wilcoxon	p_sign	fdr_bh_q
+Osmotic Synthesis	M00033	Ectoine biosynthesis (aspartate => ectoine)	0.2692	0.2636	0.0057	[-0.0987, 0.11]	2	4	20	0.1121	0.9117	0.9165	0.6875	0.9847
+Osmotic Synthesis	M00555	Betaine biosynthesis (choline => betaine)	0.3846	0.3782	0.0064	[-0.077, 0.0898]	3	1	22	0.1582	0.8755	0.715	0.625	0.9847
+Osmotic Synthesis	OtsAB	Trehalose synthesis via OtsAB	0.3077	0.3526	-0.0449	[-0.145, 0.0552]	3	4	19	-0.9232	0.3647	0.4951	1.0	0.5926
+Osmotic Synthesis	M00565	Trehalose biosynthesis (glucose-1P => trehalose)	0.0385	0.0846	-0.0462	[-0.1035, 0.0112]	0	3	23	-1.6565	0.1101	0.1088	0.25	0.4108
+Osmotic Synthesis	TreS	Trehalose-maltose interconversion	0.1923	0.1945	-0.0022	[-0.052, 0.0476]	2	2	22	-0.0909	0.9283	0.8539	1.0	0.9847
+Osmotic Transport	KdpABC	High-affinity K+ transport ATPase core	0.5	0.4982	0.0018	[-0.1934, 0.1971]	7	7	12	0.0193	0.9847	0.9499	1.0	0.9847
+Osmotic Transport	TrkKtr	Trk/Ktr potassium uptake systems	0.7308	0.6769	0.0538	[-0.0147, 0.1224]	4	1	21	1.6177	0.1183	0.138	0.375	0.4108
+Osmotic Transport	ProU	Glycine betaine/proline ABC transporter	0.5385	0.4603	0.0782	[-0.0586, 0.215]	5	3	18	1.1772	0.2502	0.2328	0.7266	0.5926
+Osmotic Transport	OpuA	Osmoprotectant ABC transporter	0.4231	0.4731	-0.05	[-0.196, 0.096]	4	6	16	-0.7055	0.487	0.4437	0.7539	0.7034
+Osmotic Transport	ProP	Proline/betaine symporter	0.2308	0.189	0.0418	[-0.042, 0.1256]	2	1	23	1.0262	0.3146	0.285	1.0	0.5926
+Osmotic Transport	BCCT	Betaine/carnitine/choline transporter family	0.6154	0.5381	0.0773	[-0.0823, 0.2369]	9	6	11	0.9974	0.3281	0.5308	0.6072	0.5926
+Osmotic Degradation	M00919	Ectoine degradation (ectoine => aspartate)	0.2308	0.1974	0.0333	[-0.0101, 0.0768]	3	0	23	1.5811	0.1264	0.1088	0.25	0.4108
+Osmotic Degradation	M00975	Betaine degradation (betaine => pyruvate)	0.2692	0.2397	0.0295	[-0.0071, 0.0661]	3	0	23	1.6597	0.1095	0.1088	0.25	0.4108

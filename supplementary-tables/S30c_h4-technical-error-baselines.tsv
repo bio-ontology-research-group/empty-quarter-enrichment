@@ -1,0 +1,9 @@
+category	pair_count	median_size_diff_kb	mean_size_diff_kb	max_size_diff_kb	median_min_af_pct	median_unaligned_kb	pairs_gt_20kb	fraction_gt_20kb	pairs_gt_50kb	fraction_gt_50kb	pairs_gt_100kb	fraction_gt_100kb
+L1_within_folder_ONT_PB	32	0.04	32.73	436.55	100.0	0.0	7	0.2188	4	0.125	3	0.0938
+L2_between_folder_same_culture_reseq	18	16.55	64.74	309.81	99.7	14.14	7	0.3889	5	0.2778	4	0.2222
+L3_cross_culture_same_substrate	304	12.05	104.12	1096.75	99.71	14.14	127	0.4178	98	0.3224	56	0.1842
+L4_cross_culture_diff_substrate	714	1.15	45.62	882.78	100.0	0.0	206	0.2885	143	0.2003	108	0.1513
+L3_L4_cross_culture_combined	1018	2.86	63.09	1096.75	99.98	0.59	333	0.3271	241	0.2367	164	0.1611
+L2_between_folder_same_culture_reseq_canonical_alias	20	8.53	58.27	309.81	99.94	2.83	7	0.35	5	0.25	4	0.2
+L3_cross_culture_same_substrate_canonical_alias	302	12.68	104.81	1096.75	99.7	14.28	127	0.4205	98	0.3245	56	0.1854
+L3_L4_cross_culture_combined_canonical_alias	1016	2.86	63.21	1096.75	99.98	0.59	333	0.3278	241	0.2372	164	0.1614

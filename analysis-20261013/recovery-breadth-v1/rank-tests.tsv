@@ -1,0 +1,19 @@
+design	endpoint	predictor	units	genera	within_genus_rank_correlation	p	q_primary
+primary99.9	name_breadth	log_genome_size	59	13	0.1987158335388525	0.1512	0.3024
+primary99.9	name_breadth	core_count	59	13	0.03653975767895969	0.8244	0.8244
+primary99.9	name_breadth	core_count_size_adjusted	59	13	0.035077697848361206	0.8292	
+primary99.9	substrate_breadth	log_genome_size	55	11	0.20338362999292972	0.1287	0.3024
+primary99.9	substrate_breadth	core_count	55	11	0.13679914339612997	0.3751	0.5001333333333333
+primary99.9	substrate_breadth	core_count_size_adjusted	55	11	0.13811694023712573	0.3659	
+direct99.99_AF90	name_breadth	log_genome_size	84	17	0.16565632581872752	0.1901	
+direct99.99_AF90	name_breadth	core_count	84	17	-0.05040001792178178	0.6696	
+direct99.99_AF90	name_breadth	core_count_size_adjusted	84	17	-0.052231704389073284	0.6548	
+direct99.99_AF90	substrate_breadth	log_genome_size	79	15	0.14046628561610697	0.2179	
+direct99.99_AF90	substrate_breadth	core_count	79	15	0.10233251382783921	0.4416	
+direct99.99_AF90	substrate_breadth	core_count_size_adjusted	79	15	0.10176184185269042	0.4317	
+omitD99.9	name_breadth	log_genome_size	50	11	0.054342386781777725	0.7041	
+omitD99.9	name_breadth	core_count	50	11	0.03517633519752163	0.8458	
+omitD99.9	name_breadth	core_count_size_adjusted	50	11	0.03939710868248328	0.8348	
+omitD99.9	substrate_breadth	log_genome_size	46	9	0.07280590065817089	0.6115	
+omitD99.9	substrate_breadth	core_count	46	9	0.17990073430529474	0.2974	
+omitD99.9	substrate_breadth	core_count_size_adjusted	46	9	0.1863206897427182	0.2693	

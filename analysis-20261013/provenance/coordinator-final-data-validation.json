@@ -1,0 +1,10 @@
+{
+  "reference_tests": 45,
+  "exploratory_sensitivity_tests": 12,
+  "BH_independently_verified_with": "scipy.stats.false_discovery_control",
+  "reference_values_unchanged_after_header_rename": true,
+  "matrix_and_power_byte_identical": true,
+  "sensitivities_below_q05": 0,
+  "culture_overlay_folders": 139,
+  "culture_overlay_unique_names": 126
+}

@@ -1,0 +1,22 @@
+{
+  "enrichment": {
+    "genomes": 93,
+    "all_three_anywhere": 3,
+    "same_contig": 3
+  },
+  "reference": {
+    "genomes": 131,
+    "all_three_anywhere": 6,
+    "same_contig": 1
+  },
+  "linked_genomes": [
+    "C-24.2",
+    "C-27.9",
+    "GCF_004011865.1",
+    "MO-5.3"
+  ],
+  "input_sha256": {
+    "module-matrix.tsv": "c4e068960ba26d8c5809c75cf3e1b377fea13220ec489136b7738a5983249f09",
+    "gene-profile-evidence.tsv": "b4ca0fd90db0c4cb9f66ec001435aee59221f43c24fe5f2dfa32ec605c1b8333"
+  }
+}

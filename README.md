@@ -1,0 +1,37 @@
+# Reproducibility Bundle: Genomic organization of osmotic-homeostasis systems in bacteria recovered from Empty Quarter enrichments
+
+**Authors:** Krishnakumar Sivakumar, Tiannyu Wang, Marwa Abdelhakim, Alejandra Lopez-Velazquez, Rund Tawfiq, Magnus Rueping, and Robert Hoehndorf  
+**ENA Study:** `PRJEB111735`
+
+## Relation to the Rub' al-Khali Pangenome Reference
+
+The Rub' al-Khali Pangenome Reference (RAK-PR; Lopez Velazquez and Hoehndorf, "Cultured bacterial genomes, pangenome graphs and a knowledge graph from the Rub' al-Khali"; ENA study `PRJEB111735`; Zenodo `10.5281/zenodo.23880198`) is the reference record for the cultures, sequencing runs, assemblies, quality tiers and species clusters analysed here. The genomes of this study are the RAK-PR assemblies. `rakpr/` holds the RAK-PR deposit tables, and `scripts/check_rakpr_concordance.py` confirms that all 1,036 exported genomes of Suppl. Table S38c agree with them: 520 are RAK-PR catalogue genomes with matching quality tier, run and assembly accession, including all 380 strict-screen genomes, and 516 are listed by RAK-PR below its quality threshold.
+
+## Contents
+
+1. **`table-index.tsv` and 55 Supporting Tables (`S1`–`S43`)**
+   - All 55 supporting TSV tables are stored both at their exact repository-relative paths (`tables/`, `analysis-20261013/`, `analysis-phase2/`, `revision-20261020/`) for automated script execution and in a flat **`supplementary-tables/`** directory (`S01_...` through `S43_...`) with **`supplementary-tables/MANIFEST.tsv`** for direct browsing.
+2. **Primary Verifiers and Figure Generator**
+   - `scripts/revise_osmotic_evidence.py`: Recomputes the targeted split-`kdpA` coding-integrity sensitivity (`S39`–`S40`), extracts the complete `C-27.9` secondary-replicon Bakta feature table (`S41`) and `malQ` local sequence contexts (`S42`) from `revision-20261020/sources/`, and verifies all input/output SHA-256 digests (`--check`).
+   - `analysis-phase2/argon-tests-v1/reproduce_h4_h7_tables.py`: Verifies the SHA-256 checksums of all 55 indexed tables in `table-index.tsv` and recomputes the retained-summary assertions, 13 osmotic-module contrasts (`S31`), 4 composite contrasts (`S31b`), 5 lineage-level protein isoelectric-point OLS models (`S32c`), within-stratum substrate Fisher tests (`S36`–`S36b`), and companion-catalogue crosswalk totals (`S38`–`S38c`).
+   - `scripts/plot_narrative_figures.py`: Rebuilds all four main figures (`publication-figures/study-recovery.pdf`, `osmotic-repertoires.pdf`, `replicon-organization.pdf`, `coding-integrity.pdf`) and all four supplementary figures (`supplement-span-accounting.pdf`, `supplement-recovery.pdf`, `current-gene-maps-print.pdf`, `platform-concordance-print.pdf`) directly from the indexed tables.
+3. **Source Sequence Extracts and Phylogeny**
+   - `revision-20261020/sources/`: Source Bakta feature table (`C-27.9.tsv`) and assemblies (`D16_ont.3.fna`, `D16_pb.15.fna`) used by `scripts/revise_osmotic_evidence.py`.
+   - `analysis-phase2/phylogeny-v1/`: 93-representative GTDB-Tk `bac120` marker alignment (`species93_bac120.faa`) and FastTree v2.2.0 Newick phylogeny (`species93_bac120.fasttree.nwk`).
+   - `analysis-20261013/scripts/`, `analysis-phase2/scripts/`, and `analysis-phase2/argon-tests-v1/scripts/`: Archived upstream workflow scripts.
+
+## Quick Verification
+
+From the root of this bundle, run:
+
+```bash
+bash run_all_checks.sh
+```
+
+Or run the three steps individually with `uv` (or Python >= 3.10 with `numpy`, `scipy`, `pandas`, `statsmodels`, and `matplotlib`):
+
+```bash
+uv run python scripts/revise_osmotic_evidence.py --check
+uv run python analysis-phase2/argon-tests-v1/reproduce_h4_h7_tables.py
+uv run python scripts/plot_narrative_figures.py
+```

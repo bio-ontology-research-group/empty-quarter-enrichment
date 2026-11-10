@@ -1,0 +1,13 @@
+design	endpoint_definition	predictor	units	genera	rho	p	q_bh_exploratory
+direct99.99_AF90	exclude_zero_named_amendments	genome_size	55	13	0.2324603965307388	0.1335	0.4005
+direct99.99_AF90	exclude_zero_named_amendments	core_count	55	13	0.05881340588750874	0.7566	0.7566
+direct99.99_AF90	include_broth_recipe_category	genome_size	76	14	0.18341620611325454	0.1	0.4000000000000001
+direct99.99_AF90	include_broth_recipe_category	core_count	76	14	0.05243434774522061	0.6609	0.7209818181818183
+omitD99.9	exclude_zero_named_amendments	genome_size	31	9	0.16586395679871024	0.3383	0.50745
+omitD99.9	exclude_zero_named_amendments	core_count	31	9	0.22692235028642388	0.3138	0.50745
+omitD99.9	include_broth_recipe_category	genome_size	46	9	0.17734715801276665	0.1788	0.42912
+omitD99.9	include_broth_recipe_category	core_count	46	9	0.12265668156155567	0.5816	0.6979200000000001
+primary99.9	exclude_zero_named_amendments	genome_size	40	11	0.39090291780380426	0.0092	0.0552
+primary99.9	exclude_zero_named_amendments	core_count	40	11	0.3005893530247886	0.2286	0.4572
+primary99.9	include_broth_recipe_category	genome_size	55	11	0.32835603977898903	0.0084	0.0552
+primary99.9	include_broth_recipe_category	core_count	55	11	0.1194787133282679	0.4586	0.6114666666666666

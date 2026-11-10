@@ -1,0 +1,26 @@
+{
+  "scope": "Targeted sensitivity excluding validated split kdpA in D16_ont.3",
+  "changed_genome_module": [
+    "D16_ont.3",
+    "KdpABC"
+  ],
+  "tests": "Two-sided one-sample t; Wilcoxon; BH within 13 modules or 4 composites",
+  "input_sha256": {
+    "analysis-phase2/metabolism-summary-v1/reference-panels.tsv": "ac288e7fb801339f109c18d6062875434158dbca54e8c12239d2d8e0cad280fe",
+    "analysis-phase2/metabolism-summary-v1/module-matrix.tsv": "c4e068960ba26d8c5809c75cf3e1b377fea13220ec489136b7738a5983249f09",
+    "analysis-phase2/argon-tests-v1/h5-osmotic-module-contrasts.tsv": "3dd5880978e955d39bcc8184a4b11adfdfbc809432988c918048ba9717ad2bcc",
+    "analysis-phase2/argon-tests-v1/h5-osmotic-composite-contrasts.tsv": "d7ec5c74106eb6ff9593142e522ecc00ec5ffcf2eae20134362c49b198f61b92",
+    "analysis-phase2/argon-tests-v1/h6-locus-read-evidence.tsv": "563fe3bf6ab62b97db1faf74c5490561be9b7b16cac62de250a73de76bc444a3",
+    "analysis-phase2/round4-adjudication-v1/kdpa-frame.json": "954f773d3343eb091ec476086d9fb8fea52812024f4a7e68be30fb4a6926f790",
+    "revision-20261020/sources/C-27.9.tsv": "66b6cc67d2c786f445dd6c2154a27e8cd8885968cbeece451eba4997f5bb63f9",
+    "revision-20261020/sources/D16_ont.3.fna": "1a842d1b8eb39eb3db61535dd7d57f462598eb79f18bdae9066b7085e2ef6a64",
+    "revision-20261020/sources/D16_pb.15.fna": "1ea2a998781c33edb0b4bd9891b4201c22abc6f1f936d467d0f3df1124e386ff",
+    "scripts/revise_osmotic_evidence.py": "b48cbccc180b81a5c60a98ec5b163a5a41d3d1573e6befb9dbd1c8ba06c1574c"
+  },
+  "output_sha256": {
+    "integrity-lineage-contrasts.tsv": "02eba6624cb4ab0f069285a61a20d1e8d961da4de4f6d0b01e645b18780eee32",
+    "integrity-summary.tsv": "92bf871bf9cf6338b85e124a4164574a375b65fd78852af89c814c0a07748719",
+    "replicon-features.tsv": "37ac484940070c329b01111dee6e6b3124e0099c7749a603fbbf9d75936d3b8b",
+    "malq-sequence-context.tsv": "71c9a90679750105716415ff4290ca8682232caa957dd3a824f878f95aa1f89e"
+  }
+}

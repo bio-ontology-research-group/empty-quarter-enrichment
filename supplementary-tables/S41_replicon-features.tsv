@@ -1,0 +1,139 @@
+contig	type	start	end	strand	locus_tag	gene	product	dbxrefs
+contig_261	cds	234	992	-	FAAGCB_03339		Cytochrome c oxidase assembly protein	SO:0001217, UniRef:UniRef50_B4RAV0
+contig_261	cds	1100	1657	+	FAAGCB_03340		DUF305 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A126R3K8
+contig_261	cds	1654	2307	+	FAAGCB_03341		Exopolysaccharide biosynthesis protein	SO:0001217, UniRef:UniRef50_A0A0W1QLH2
+contig_261	cds	2386	2895	+	FAAGCB_03342	yetF	YetF C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_F8CN14
+contig_261	cds	3052	3225	+	FAAGCB_03343		UPF0391 membrane protein NX02_06550	SO:0001217, UniRef:UniRef50_W0ABL4
+contig_261	cds	3307	5004	-	FAAGCB_03344		dATP pyrophosphohydrolase	SO:0001217, UniRef:UniRef50_A0AAD1G235
+contig_261	cds	5325	8984	-	FAAGCB_03345		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_W0AJ89
+contig_261	cds	9168	10070	-	FAAGCB_03346		Amidohydrolase-related domain-containing protein	SO:0001217, UniRef:UniRef50_V4RBA6
+contig_261	cds	10120	10869	-	FAAGCB_03347		Short-chain alcohol dehydrogenase like protein	SO:0001217, UniRef:UniRef50_J2VJF2
+contig_261	cds	10866	11723	-	FAAGCB_03348		Fumarylacetoacetase-like C-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1Q4DF96
+contig_261	cds	11735	12928	-	FAAGCB_03349	rhmD	L-rhamnonate dehydratase	EC:4.2.1.90, GO:0050032, KEGG:K12661, SO:0001217, UniRef:UniRef50_Q1NEI8, UniRef:UniRef90_A0A654BIB9
+contig_261	cds	13129	13971	+	FAAGCB_03350	allR	HTH-type transcriptional repressor AllR	SO:0001217, UniRef:UniRef50_A0A2T5MD64
+contig_261	cds	13987	14751	+	FAAGCB_03351		Short-chain dehydrogenase	SO:0001217, UniRef:UniRef50_A3LZU7, UniRef:UniRef90_A0A0W1QNX5
+contig_261	cds	14748	15539	+	FAAGCB_03352		SGNH hydrolase-type esterase domain-containing protein	SO:0001217, UniRef:UniRef50_W0AN57
+contig_261	cds	15536	16297	+	FAAGCB_03353		Fe-S oxidoreductase	SO:0001217, UniRef:UniRef50_A0A0G3BIH0
+contig_261	cds	16294	17688	+	FAAGCB_03354		(Fe-S)-binding protein	SO:0001217, UniRef:UniRef50_A0A175R9J8
+contig_261	cds	17685	18296	+	FAAGCB_03355		LUD domain-containing protein	SO:0001217, UniRef:UniRef50_Q1NEJ5
+contig_261	cds	18437	21433	+	FAAGCB_03356		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_A0A0Q6K9L5
+contig_261	cds	21468	23039	+	FAAGCB_03357		non-reducing end alpha-L-arabinofuranosidase	SO:0001217, UniRef:UniRef50_A0A1I5C2Q1
+contig_261	cds	23106	24992	+	FAAGCB_03358	yesW	Rhamnogalacturonan endolyase YesW	SO:0001217, UniRef:UniRef50_A0A1V1UZ12
+contig_261	cds	25023	26225	+	FAAGCB_03359		Rhamnogalacturonan acetylesterase	SO:0001217, UniRef:UniRef50_A0A4Q1C6Y8
+contig_261	cds	26269	27831	+	FAAGCB_03360		Rhamnogalacturonase A/B/Epimerase-like pectate lyase domain-containing protein	SO:0001217, UniRef:UniRef50_F5IYV8
+contig_261	cds	27900	28214	+	FAAGCB_03361		L-rhamnose mutarotase	SO:0001217, UniRef:UniRef50_A6U608
+contig_261	cds	28211	31195	+	FAAGCB_03362		beta-galactosidase	SO:0001217, UniRef:UniRef50_R0D0S6
+contig_261	cds	31192	32136	+	FAAGCB_03363		alpha/beta hydrolase	SO:0001217, UniRef:UniRef50_A0A0Q4IHK4, UniRef:UniRef90_UPI00222549D3
+contig_261	cds	32166	33275	+	FAAGCB_03364	rhiN	Rhamnogalacturonides degradation protein RhiN	SO:0001217, UniRef:UniRef50_E0SDL0
+contig_261	cds	33350	33766	+	FAAGCB_03365		DUF2946 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A6G6Y7F9
+contig_261	cds	33865	36009	+	FAAGCB_03366		Putative TonB-dependent receptor	SO:0001217, UniRef:UniRef50_U3A255
+contig_261	cds	36108	38360	+	FAAGCB_03367		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_K9DG26
+contig_261	cds	38357	38935	+	FAAGCB_03368		DUF3325 domain-containing protein	SO:0001217, UniRef:UniRef50_G2IK52
+contig_261	cds	38932	40416	+	FAAGCB_03369		Peptidase	SO:0001217, UniRef:UniRef50_D4Z443
+contig_261	cds	40420	42414	-	FAAGCB_03370		Glycosyl hydrolase family 92	SO:0001217, UniRef:UniRef50_A0A7V8FIA2
+contig_261	cds	42411	43673	-	FAAGCB_03371		DUF218 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A0Q8XT49
+contig_261	cds	43676	46192	-	FAAGCB_03372		TonB-denpendent receptor	SO:0001217, UniRef:UniRef50_W0AHZ6
+contig_261	cds	46375	47892	+	FAAGCB_03373		Major facilitator superfamily (MFS) profile domain-containing protein	SO:0001217, UniRef:UniRef50_K9DAX5
+contig_261	cds	47911	48747	-	FAAGCB_03374		4-deoxy-L-threo-5-hexosulose-uronate ketol-isomerase	SO:0001217, UniRef:UniRef50_Q8PE32
+contig_261	cds	48766	49917	-	FAAGCB_03375		Unsaturated uronyl hydrolase-like protein	SO:0001217, UniRef:UniRef50_Q21DM8
+contig_261	cds	50060	53011	-	FAAGCB_03376		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_A0A7Y9K491
+contig_261	cds	53197	53994	-	FAAGCB_03377		HTH gntR-type domain-containing protein	SO:0001217, UniRef:UniRef50_W0A9X4
+contig_261	cds	54054	57281	+	FAAGCB_03378		Beta-galactosidase	SO:0001217, UniRef:UniRef50_A0A1I5RGZ0
+contig_261	cds	57278	58207	+	FAAGCB_03379		Glycosyl hydrolase family 88	SO:0001217, UniRef:UniRef50_A0A7Y9FQD7
+contig_261	cds	58230	59486	+	FAAGCB_03380		DUF2264 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A178IM63
+contig_261	cds	59820	61412	-	FAAGCB_03381		Thioredoxin reductase	SO:0001217, UniRef:UniRef50_A0A1C7D7M1
+contig_261	cds	61533	73928	-	FAAGCB_03382		Filamentous haemagglutinin FhaB/tRNA nuclease CdiA-like TPS domain-containing protein	SO:0001217, UniRef:UniRef50_M4S8Z1
+contig_261	cds	74006	75763	-	FAAGCB_03383		hypothetical protein	
+contig_261	cds	75806	76522	-	FAAGCB_03384	tonB	Protein TonB	SO:0001217, UniRef:UniRef50_A0A0S3EZP7
+contig_261	cds	76522	76941	-	FAAGCB_03385	exbD	Biopolymer transporter ExbD	SO:0001217, UniRef:UniRef50_Q6NA35, UniRef:UniRef90_A0A1L6JFS7
+contig_261	cds	76957	78690	-	FAAGCB_03386		DUF2341 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A3A1P9G4, UniRef:UniRef90_UPI001456D00D
+contig_261	cds	78690	80279	-	FAAGCB_03387		Secretion protein	SO:0001217, UniRef:UniRef50_A0A2D2B2S8
+contig_261	cds	80662	81480	-	FAAGCB_03388		hypothetical protein	PFAM:PF00165.29, PFAM:PF12833.13
+contig_261	cds	81616	82302	+	FAAGCB_03389		hypothetical protein	PFAM:PF03544.19
+contig_261	cds	82299	83003	+	FAAGCB_03390		hypothetical protein	
+contig_261	cds	83000	83542	+	FAAGCB_03391		RNA polymerase sigma-70 factor, ECF subfamily	SO:0001217, UniRef:UniRef50_A0A239GIS2
+contig_261	cds	83588	84574	+	FAAGCB_03392	fecR	FecR family protein	SO:0001217, UniRef:UniRef50_A0A239GL15
+contig_261	cds	84746	85054	+	FAAGCB_03393		hypothetical protein	
+contig_261	cds	85165	85254	+	FAAGCB_03394		K(+)-transporting ATPase subunit F	RefSeq:WP_066689868.1, SO:0001217, UniParc:UPI0007B2E4E2, UniRef:UniRef100_A0A326GRJ8, UniRef:UniRef50_A0A4P6G5C4, UniRef:UniRef90_A0A430DPN8
+contig_261	cds	85268	86971	+	FAAGCB_03395		Potassium-transporting ATPase potassium-binding subunit	SO:0001217, UniRef:UniRef50_Q8U9D8
+contig_261	cds	86985	89015	+	FAAGCB_03396		Potassium-transporting ATPase ATP-binding subunit	SO:0001217, UniRef:UniRef50_K9WNZ4
+contig_261	cds	89027	89614	+	FAAGCB_03397	kdpC	Potassium-transporting ATPase KdpC subunit	SO:0001217, UniRef:UniRef50_Q8U9E0
+contig_261	cds	89611	92277	+	FAAGCB_03398		histidine kinase	SO:0001217, UniRef:UniRef50_A0A1X9YEX7
+contig_261	cds	92274	92969	+	FAAGCB_03399		Fis family transcriptional regulator	SO:0001217, UniRef:UniRef50_T0HRE7
+contig_261	cds	93028	94368	-	FAAGCB_03400		DUF2254 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A245ZTF4
+contig_261	cds	94503	94706	+	FAAGCB_03401		ParD-like antitoxin of type II ParDE toxin-antitoxin system	SO:0001217, UniRef:UniRef50_M4SEN8
+contig_261	cds	94708	95487	+	FAAGCB_03402		Methionine aminopeptidase	SO:0001217, UniRef:UniRef50_A0A0Q5UU46
+contig_261	cds	95625	97040	+	FAAGCB_03403		Chromate efflux transporter	SO:0001217, UniRef:UniRef50_A0A4V1PRQ9
+contig_261	cds	97252	98427	+	FAAGCB_03404		hypothetical protein	PFAM:PF00108.29, PFAM:PF00109.32, PFAM:PF02803.24
+contig_261	cds	98466	99248	+	FAAGCB_03405		SDR family NAD(P)-dependent oxidoreductase	SO:0001217, UniRef:UniRef50_H9H1B1, UniRef:UniRef90_UPI0025CDFEBD
+contig_261	cds	99253	100272	+	FAAGCB_03406		Carnitine dehydratase	SO:0001217, UniRef:UniRef50_A0A1Y2Q6B1
+contig_261	cds	100474	101115	-	FAAGCB_03407	tetR	TetR family transcriptional regulator	SO:0001217, UniRef:UniRef50_A0A931H9U6
+contig_261	cds	101307	101912	-	FAAGCB_03408		hypothetical protein	
+contig_261	cds	102232	103767	+	FAAGCB_03409		Fic family protein	SO:0001217, UniRef:UniRef50_I5AYR8, UniRef:UniRef90_UPI00234B70CD
+contig_261	cds	103972	104562	+	FAAGCB_03410		DNA-binding response regulator	SO:0001217, UniRef:UniRef50_Q1NHM9
+contig_261	cds	104698	105372	-	FAAGCB_03411		hypothetical protein	
+contig_261	cds	105461	106426	-	FAAGCB_03412		Transmembrane protein	SO:0001217, UniRef:UniRef50_S5UZS4
+contig_261	cds	106525	113112	-	FAAGCB_03413		hypothetical protein	PFAM:PF05860.19, PFAM:PF18676.6
+contig_261	cds	113124	114881	-	FAAGCB_03414		ShlB/FhaC/HecB family hemolysin secretion/activation protein	SO:0001217, UniRef:UniRef50_A0AA42CRG2
+contig_261	cds	115144	116559	-	FAAGCB_03415		Multidrug transporter	SO:0001217, UniRef:UniRef50_A0A401J4Z9
+contig_261	cds	116556	117617	-	FAAGCB_03416		Efflux RND transporter periplasmic adaptor subunit	SO:0001217, UniRef:UniRef50_A0A7Y0BSA7
+contig_261	cds	117601	119295	-	FAAGCB_03417		ABC transmembrane type-1 domain-containing protein	SO:0001217, UniRef:UniRef50_T0HUW1
+contig_261	cds	119383	120447	-	FAAGCB_03418		Hydrogen peroxide-inducible genes activator protein	SO:0001217, UniRef:UniRef50_Q8PAK2
+contig_261	cds	120773	123517	+	FAAGCB_03419		Secretin/TonB short N-terminal domain-containing protein	SO:0001217, UniRef:UniRef50_A0A0Q8EY03
+contig_261	cds	123655	125058	+	FAAGCB_03420		Alkaline phosphatase	SO:0001217, UniRef:UniRef50_P19147
+contig_261	cds	125341	126474	+	FAAGCB_03421		helix-turn-helix domain-containing protein	SO:0001217, UniRef:UniRef50_UPI002453FDA4
+contig_261	cds	126596	128389	+	FAAGCB_03422		Carboxypeptidase	SO:0001217, UniRef:UniRef50_A0A328AQ36
+contig_261	cds	128386	129726	-	FAAGCB_03423		Proline/betaine transporter	SO:0001217, UniRef:UniRef50_A0A158S0L7
+contig_261	cds	129723	130967	-	FAAGCB_03424		Major facilitator superfamily MFS_1	SO:0001217, UniRef:UniRef50_A0A095D106
+contig_261	cds	131011	132444	-	FAAGCB_03425		aspartate kinase	SO:0001217, UniRef:UniRef50_K2MNF4
+contig_261	cds	132441	133352	-	FAAGCB_03426		Ectoine hydroxylase	SO:0001217, UniRef:UniRef50_A0A3P1SJ70
+contig_261	cds	133374	133787	-	FAAGCB_03427		L-ectoine synthase	SO:0001217, UniRef:UniRef50_Q1GNW6
+contig_261	cds	133806	135107	-	FAAGCB_03428		hypothetical protein	PFAM:PF00202.27
+contig_261	cds	135122	135652	-	FAAGCB_03429		L-2,4-diaminobutyric acid acetyltransferase	SO:0001217, UniRef:UniRef50_A0A126RDA2
+contig_261	cds	135869	136357	+	FAAGCB_03430	marR	MarR family transcriptional regulator	SO:0001217, UniRef:UniRef50_A0A4U1L3V9
+contig_261	cds	136414	137001	-	FAAGCB_03431		Heme oxygenase	SO:0001217, UniRef:UniRef50_A0A5S9P710
+contig_261	cds	137040	139928	-	FAAGCB_03432		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_A0AAJ3ZXJ4
+contig_261	cds	140083	140607	+	FAAGCB_03433		RNA polymerase sigma-70 factor (ECF subfamily)	SO:0001217, UniRef:UniRef50_A0A7W6A2Z6
+contig_261	cds	140604	141524	+	FAAGCB_03434		Transmembrane sensor	SO:0001217, UniRef:UniRef50_A0A7W6NYJ0
+contig_261	cds	141521	142219	+	FAAGCB_03435	tonB	Protein TonB	SO:0001217, UniRef:UniRef50_A0A7W6NY72
+contig_261	cds	142305	142709	+	FAAGCB_03436		Dabb family protein	SO:0001217, UniRef:UniRef50_A0A3M8G7M8
+contig_261	cds	142717	143364	-	FAAGCB_03437		HTH tetR-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A102DCA9
+contig_261	cds	143552	143935	+	FAAGCB_03438		Cytochrome c domain-containing protein	SO:0001217, UniRef:UniRef50_Q9A8X9
+contig_261	cds	143945	145360	+	FAAGCB_03439		FAD-binding PCMH-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A0N1LML7
+contig_261	cds	145353	146636	+	FAAGCB_03440		L-gulono-1,4-lactone oxidase	SO:0001217, UniRef:UniRef50_A0A1W7MD54
+contig_261	cds	146828	147610	+	FAAGCB_03441	fixK	Nitrogen fixation regulation protein FixK	SO:0001217, UniRef:UniRef50_A0A1V2EUL9
+contig_261	cds	147607	148179	-	FAAGCB_03442		HTH gntR-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2K2G2V5
+contig_261	cds	148306	150408	-	FAAGCB_03443		Methyl-accepting chemotaxis protein	SO:0001217, UniRef:UniRef50_A0A219B6H3
+contig_261	cds	150843	152042	+	FAAGCB_03444		Chromosome partitioning protein	KEGG:K03496, SO:0001217, UniRef:UniRef50_A0A0F7KYI2, UniRef:UniRef90_A0A196N3G0
+contig_261	cds	152090	153196	+	FAAGCB_03445		ParB/Sulfiredoxin domain-containing protein	SO:0001217, UniRef:UniRef50_A0A173L0U7
+contig_261	cds	153368	154555	+	FAAGCB_03446		Plasmid replication initiator protein	SO:0001217, UniRef:UniRef50_A0A916ZA17
+contig_261	cds	154998	155300	-	FAAGCB_03447	ccdB	Toxin CcdB	SO:0001217, UniRef:UniRef50_D4YZH8
+contig_261	cds	155300	155545	-	FAAGCB_03448	ccdA	Post-segregation antitoxin CcdA	SO:0001217, UniRef:UniRef50_C7JJ40
+contig_261	cds	155765	159142	+	FAAGCB_03449		Autotransporter domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1X9YJF9
+contig_261	cds	159438	160136	+	FAAGCB_03450		DUF6250 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A6H9HBH0
+contig_261	cds	160255	162978	+	FAAGCB_03451		Tat pathway signal sequence domain protein	SO:0001217, UniRef:UniRef50_A0A013WZI1
+contig_261	cds	163042	164661	-	FAAGCB_03452		Alkaline phosphatase	SO:0001217, UniRef:UniRef50_A0A0U5FJG9
+contig_261	cds	164743	167637	-	FAAGCB_03453		Ferric-pseudobactin 358 receptor	SO:0001217, UniRef:UniRef50_A0A1V2ERM7
+contig_261	cds	167722	168681	-	FAAGCB_03454	fecR	Fec operon regulator FecR	SO:0001217, UniRef:UniRef50_A0A245ZE37
+contig_261	cds	168665	169240	-	FAAGCB_03455	fecI	Putative RNA polymerase sigma factor FecI	SO:0001217, UniRef:UniRef50_A0A1V2ET43
+contig_261	cds	169611	171791	+	FAAGCB_03456		Poly(Beta-D-mannuronate) lyase	SO:0001217, UniRef:UniRef50_A0A6H9H4N3
+contig_261	cds	171788	173965	+	FAAGCB_03457		Alginate lyase family protein	EC:4.2.2.26, KEGG:K20525, SO:0001217, UniRef:UniRef50_B2FSW8, UniRef:UniRef90_A0A518RCF2
+contig_261	cds	173962	175239	+	FAAGCB_03458		MFS transporter	SO:0001217, UniRef:UniRef50_A0A1H7RP02, UniRef:UniRef90_A0A518RCE5
+contig_261	cds	175240	175992	+	FAAGCB_03459		Glucose 1-dehydrogenase	SO:0001217, UniRef:UniRef50_A0A0N7LNG7, UniRef:UniRef90_A0A518RCE8
+contig_261	cds	176026	176913	+	FAAGCB_03460		SGNH hydrolase-type esterase domain-containing protein	SO:0001217, UniRef:UniRef50_D9QNM0
+contig_261	cds	177056	179923	+	FAAGCB_03461		TonB-dependent receptor	SO:0001217, UniRef:UniRef50_A0A2K8MJC8
+contig_261	cds	180019	180768	+	FAAGCB_03462	fadR	FadR family transcriptional regulator	SO:0001217, UniRef:UniRef50_A0A059FS66, UniRef:UniRef90_A0A4Q3AKR8
+contig_261	cds	181050	181421	+	FAAGCB_03463		HTH cro/C1-type domain-containing protein	SO:0001217, UniRef:UniRef50_A0A1S1HCR8
+contig_261	cds	181421	182704	+	FAAGCB_03464	hipA	Serine/threonine-protein kinase HipA	SO:0001217, UniRef:UniRef50_A0A1H8UH56
+contig_261	cds	182882	183265	+	FAAGCB_03465		DUF305 domain-containing protein	SO:0001217, UniRef:UniRef50_A0A2A4B5P5
+contig_261	cds	183267	184697	+	FAAGCB_03466	yncE	YncE family protein	SO:0001217, UniRef:UniRef50_A0A419R3D9
+contig_261	cds	184704	185225	+	FAAGCB_03467		RNA polymerase sigma factor	SO:0001217, UniRef:UniRef50_A0A3M3E7Q0, UniRef:UniRef90_A0A430EG37
+contig_261	cds	185222	186010	+	FAAGCB_03468		Anti-sigma factor	SO:0001217, UniRef:UniRef50_A0A2U8W6Q7, UniRef:UniRef90_A0A2A4B195
+contig_261	cds	186124	186513	+	FAAGCB_03469		Lipoprotein	SO:0001217, UniRef:UniRef50_A0A410UXW7, UniRef:UniRef90_A0A430EG83
+contig_261	cds	186614	188143	+	FAAGCB_03470		Autotransporter domain-containing protein	SO:0001217, UniRef:UniRef50_A0A257WWE0
+contig_261	cds	188167	188448	-	FAAGCB_03471		Major facilitator superfamily (MFS) profile domain-containing protein	SO:0001217, UniRef:UniRef50_A0A0F5PFL5
+contig_261	cds	188452	190986	-	FAAGCB_03472		cytochrome-c oxidase	SO:0001217, UniRef:UniRef50_A0A2U9S8H6
+contig_261	cds	190983	191909	-	FAAGCB_03473		cytochrome-c oxidase	SO:0001217, UniRef:UniRef50_A0A1Z3U4W6
+contig_261	cds	191914	192207	-	FAAGCB_03474		C-type cytochrome	SO:0001217, UniRef:UniRef50_A0A6I4TVH8
+contig_261	cds	192242	193081	+	FAAGCB_03475		hypothetical protein	
+contig_261	cds	192967	193287	-	FAAGCB_03476		hypothetical protein	PFAM:PF01292.26

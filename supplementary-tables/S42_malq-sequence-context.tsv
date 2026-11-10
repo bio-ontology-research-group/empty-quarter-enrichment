@@ -1,0 +1,3 @@
+genome	contig	position_1based	sequence_start_1based	sequence_end_1based	forward_strand_sequence	base_at_position	run_length	run_start_1based	run_end_1based
+D16_ont.3	contig_401	2001554	2001544	2001564	GGTTGCCCCAGGTACTGGCCG	G	2	2001554	2001555
+D16_pb.15	contig_156	2627235	2627225	2627245	GGTTGCCCCAGTACTGGCCGA	G	1	2627235	2627235
