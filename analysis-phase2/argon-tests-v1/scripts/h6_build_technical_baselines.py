@@ -17,14 +17,15 @@ Emits:
 - assembly_qc_comparison.tsv
 """
 
+import os
 import csv
 import json
 from collections import defaultdict
 from pathlib import Path
 
-BASE = Path("/home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/review-loop-20261013")
-H6_DIR = Path("/home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H6")
-H4_DIR = Path("/home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H4")
+BASE = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])) + "/enrichment-paper/review-loop-20261013")
+H6_DIR = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])) + "/enrichment-paper/argon-tests-20261014/H6")
+H4_DIR = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])) + "/enrichment-paper/argon-tests-20261014/H4")
 
 def main():
     inv = {r["mag_id"]: r for r in csv.DictReader(open(BASE / "analysis/bakta-cohort-v1/genome-inventory.tsv"), delimiter="\t")}

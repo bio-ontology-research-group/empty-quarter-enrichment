@@ -2,7 +2,7 @@
 import pysam,csv,json,hashlib,sys,collections,os
 from pathlib import Path
 p=Path(sys.argv[1]);o=p/'analysis/kdpa-read-support-v1';o.mkdir(exist_ok=True)
-root=Path('/ibex/project/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_krish_2025/plate1/assembly_data_metaflye/15_C-21_metaflye');src=root/'15_C-21.bam';ctg='contig_98';a=2451785;b=2457119
+root=Path(os.path.expandvars('${IBEX_PROJECT}/EmptyQuarter_Data/cultures/assemblies/assemblies_krish_2025/plate1/assembly_data_metaflye/15_C-21_metaflye'));src=root/'15_C-21.bam';ctg='contig_98';a=2451785;b=2457119
 seqs={};name=None
 for l in (p/'analysis/within-lineage-v1/genomes/C-21.1.fna').open():
  if l.startswith('>'):name=l[1:].split()[0];seqs[name]=''

@@ -5,10 +5,11 @@ Emits:
 - reference_split_rate_summary.tsv
 """
 
+import os
 import csv
 from pathlib import Path
 
-H6_DIR = Path("/home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H6")
+H6_DIR = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])) + "/enrichment-paper/argon-tests-20261014/H6")
 
 def main():
     with open(H6_DIR / "candidate_split_ko_audit.tsv") as f:

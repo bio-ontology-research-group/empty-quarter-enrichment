@@ -6,7 +6,7 @@ from collections import Counter
 from export_current_cohort import fasta,sha
 R=Path(sys.argv[1]);O=R/'assembly-source-audit-v1';O.mkdir(exist_ok=False)
 rd=lambda p:list(csv.DictReader(open(p),delimiter='\t'))
-base=Path('/ibex/scratch/projects/c2014/rob/functional_analysis')
+base=Path(os.path.expandvars('${EQ_FUNCTIONAL_ANALYSIS}'))
 taxfile=base/'02_taxonomy/gtdbtk/classify/gtdbtk.bac120.summary.tsv';tax={r['user_genome']:r for r in rd(taxfile)}
 qcfile=base/'01_mag_qc/checkm2/output/quality_report.tsv';qc={r['Name']:r for r in rd(qcfile)}
 logs=[base/'02_taxonomy/gtdbtk/gtdbtk.log',base/'01_mag_qc/checkm2/output/checkm2.log']

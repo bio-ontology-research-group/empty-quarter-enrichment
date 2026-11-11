@@ -10,7 +10,7 @@ for item in r['tree_inputs']+[r['taxonomy_input']]:
  negative=len(re.findall(r':-\d',dst.read_text())) if dst.suffix=='.tree' else None
  manifest.append(dict(source=str(src),copy=str(dst),sha256=digest,bytes=dst.stat().st_size,negative_branches=negative))
 (o/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
-conda=Path('/ibex/scratch/projects/c2014/rob/miniconda3')
+conda=Path(os.path.expandvars('${CONDA_ROOT}'))
 for name in ['gtdbtk','instrain','gapseq-env']:
  with (p/'provenance'/('environment-'+name+'.txt')).open('w') as f:
   subprocess.run([str(conda/'bin/conda'),'list','--explicit','-p',str(conda/'envs'/name)],stdout=f,check=True)

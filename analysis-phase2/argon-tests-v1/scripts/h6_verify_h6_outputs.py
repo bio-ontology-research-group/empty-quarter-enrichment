@@ -5,12 +5,13 @@ Emits:
 - verification_digest.json
 """
 
+import os
 import csv
 import hashlib
 import json
 from pathlib import Path
 
-H6_DIR = Path("/home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H6")
+H6_DIR = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])) + "/enrichment-paper/argon-tests-20261014/H6")
 
 def get_file_info(p):
     data = p.read_bytes()

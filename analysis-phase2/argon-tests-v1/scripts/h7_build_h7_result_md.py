@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Build RESULT.md dynamically from retained H7 tables, JSON outputs, and verification digest."""
 
+import os
 import csv
 import json
 from pathlib import Path
 
-ROOT = Path("/home/leechuck/Public/software/empty-quarter-workbench")
+ROOT = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])))
 H7_DIR = ROOT / "enrichment-paper/argon-tests-20261014/H7"
 
 def load_tsv(path):
@@ -39,7 +40,7 @@ def main():
         "",
         "**Date:** 2026-10-14  ",
         "**Evaluator:** Gemini 3.8 Flash High (Computational Analyst)  ",
-        "**Pre-Test Framework:** [`COORDINATOR-GATE.md`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/COORDINATOR-GATE.md), [`coordinator/EVALUATION.md`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-hypotheses-20261014/coordinator/EVALUATION.md), [`coordinator/design-overlap.json`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-hypotheses-20261014/coordinator/design-overlap.json), and [`ARGON-HYPOTHESES.md`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-hypotheses-20261014/ARGON-HYPOTHESES.md) (H7)  ",
+        "**Pre-Test Framework:** [`COORDINATOR-GATE.md`](COORDINATOR-GATE.md), [`coordinator/EVALUATION.md`](../argon-hypotheses-20261014/coordinator/EVALUATION.md), [`coordinator/design-overlap.json`](../argon-hypotheses-20261014/coordinator/design-overlap.json), and [`ARGON-HYPOTHESES.md`](../argon-hypotheses-20261014/ARGON-HYPOTHESES.md) (H7)  ",
         "**Inferential Units:** $n=126$ named enrichment cultures ($n=125$ genome-bearing; 139 sequencing folders), $n=380$ strict metagenome-assembled genomes (>90% completeness, <5% contamination), $n=140$ deduplicated primary ANI99.9 strain clusters (58 multi-genome clusters), and $n=93$ primary ANI95 species representatives.  ",
         "**Scope Note:** These decision criteria represent coordinator-specified evaluation thresholds within an exploratory hypothesis portfolio, not a preregistered clinical trial. A failed feasibility gate reflects statistical non-identifiability, absence of detectable enrichment, or taxonomic confounding, not empirical falsification of a biological mechanism.  ",
         "",
@@ -49,12 +50,12 @@ def main():
         "",
         "| Component / Contrast | Primary Gate Status | Decisive Statistical & Biochemical Evidence | Output Table Link |",
         "| :--- | :--- | :--- | :--- |",
-        "| **Global Broth Effect (`LB=True` vs `LB=False`)** | **NON-IDENTIFIABLE / FORBIDDEN** | Exactly **0 of 21** prefix/substrate strata contain both LB classes (`design-overlap.json`). Fitting a global broth effect is mathematically unidentifiable due to complete collinearity with substrate types. | [`h7_stratum_table.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_stratum_table.tsv) |",
-        "| **Biochemical Specificity (`M00878`, `M00631`)** | **DISQUALIFIED / UNLINKED** | Phenylacetate degradation `M00878` is specific to phenylacetic acid ($C_8H_8O_2$, never supplied; paa does not cleave benzoate or phenol; **0/93** complete in cohort). D-galacturonate degradation `M00631` is specific to pectin hexuronate ($C_6H_{10}O_7$, never supplied; uxa does not catabolize glucose, sucrose, or starch). Both are disqualified as generic substrate assays. | [`h7_biochemical_module_audit.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_biochemical_module_audit.tsv) |",
-        "| **Sub-experiment 60A (Aromatic vs Basal, `LB=True`)** | **NOT SUPPORTED (Null)** | Cognate catechol cleavage (`M00568`/`M00569`) and benzoate degradation (`M00551`) show zero significant enrichment in Aromatic cultures. Strain-collapsed: `M00568` is **0/15 vs 3/35** ($p=0.5446$); `M00569` is **1/15 vs 0/35** ($p=0.3000$, Holm-adjusted $p=1.0$, FDR $q=1.0$); `M00551` is **0/15 vs 3/35** ($p=0.5446$). | [`h7_test_statistics.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_test_statistics.tsv) |",
-        "| **Sub-experiment 60B (Organic Acid vs Saccharide, `LB=False`)** | **NOT SUPPORTED (Null)** | Glyoxylate cycle (`M00012`) prevalence does not differ between Organic Acid and Saccharide regimes: culture **8/12 vs 12/20** ($p=1.0$); strain-collapsed **11/30 (36.7%) vs 17/40 (42.5%)** (OR 0.78, 95% CI 0.30–2.07, $p=0.8056$, Holm $p=1.0$, FDR $q=1.0$). Central carbohydrate modules (`M00001`, `M00004`, `M00008`, `M00854`, `M00855`) show no enrichment (min strain $q=0.6308$). | [`h7_test_statistics.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_test_statistics.tsv) |",
-        "| **Phylogenetic / Family Adjustment** | **FEASIBILITY GATE FAILED (Zero Power)** | Substrates sort whole phylogenetic families (*Bacillaceae* in Basal, *Pseudomonadaceae* in minimal media). Within shared families, metabolic module presence is almost 100% invariant between regimes. Cochran-Mantel-Haenszel test for `M00012` yields pooled OR 3.67, $p=0.3711$ (only 2 informative families); 10,000 within-family permutations yield $p=0.9446$. Replicates Phase 1 `family-module-tests.tsv` null finding (min $q=0.258$). | [`h7_family_stratified_tests.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_family_stratified_tests.tsv) |",
-        "| **Directional Replication Check (41A, `LB=True`)** | **CONSISTENT NULL** | Across $n=27$ prefix-41 cultures, aromatic catechol modules show no enrichment in Aromatic vs Basal (strain `M00568` **1/5 vs 3/22**, $p=1.0$; `M00569` **0/5 vs 0/22**, $p=1.0$; `M00551` **1/5 vs 3/22**, $p=1.0$). | [`h7_directional_41a_check.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_directional_41a_check.tsv) |",
+        "| **Global Broth Effect (`LB=True` vs `LB=False`)** | **NON-IDENTIFIABLE / FORBIDDEN** | Exactly **0 of 21** prefix/substrate strata contain both LB classes (`design-overlap.json`). Fitting a global broth effect is mathematically unidentifiable due to complete collinearity with substrate types. | [`h7_stratum_table.tsv`](h7_stratum_table.tsv) |",
+        "| **Biochemical Specificity (`M00878`, `M00631`)** | **DISQUALIFIED / UNLINKED** | Phenylacetate degradation `M00878` is specific to phenylacetic acid ($C_8H_8O_2$, never supplied; paa does not cleave benzoate or phenol; **0/93** complete in cohort). D-galacturonate degradation `M00631` is specific to pectin hexuronate ($C_6H_{10}O_7$, never supplied; uxa does not catabolize glucose, sucrose, or starch). Both are disqualified as generic substrate assays. | [`h7_biochemical_module_audit.tsv`](h7_biochemical_module_audit.tsv) |",
+        "| **Sub-experiment 60A (Aromatic vs Basal, `LB=True`)** | **NOT SUPPORTED (Null)** | Cognate catechol cleavage (`M00568`/`M00569`) and benzoate degradation (`M00551`) show zero significant enrichment in Aromatic cultures. Strain-collapsed: `M00568` is **0/15 vs 3/35** ($p=0.5446$); `M00569` is **1/15 vs 0/35** ($p=0.3000$, Holm-adjusted $p=1.0$, FDR $q=1.0$); `M00551` is **0/15 vs 3/35** ($p=0.5446$). | [`h7_test_statistics.tsv`](h7_test_statistics.tsv) |",
+        "| **Sub-experiment 60B (Organic Acid vs Saccharide, `LB=False`)** | **NOT SUPPORTED (Null)** | Glyoxylate cycle (`M00012`) prevalence does not differ between Organic Acid and Saccharide regimes: culture **8/12 vs 12/20** ($p=1.0$); strain-collapsed **11/30 (36.7%) vs 17/40 (42.5%)** (OR 0.78, 95% CI 0.30–2.07, $p=0.8056$, Holm $p=1.0$, FDR $q=1.0$). Central carbohydrate modules (`M00001`, `M00004`, `M00008`, `M00854`, `M00855`) show no enrichment (min strain $q=0.6308$). | [`h7_test_statistics.tsv`](h7_test_statistics.tsv) |",
+        "| **Phylogenetic / Family Adjustment** | **FEASIBILITY GATE FAILED (Zero Power)** | Substrates sort whole phylogenetic families (*Bacillaceae* in Basal, *Pseudomonadaceae* in minimal media). Within shared families, metabolic module presence is almost 100% invariant between regimes. Cochran-Mantel-Haenszel test for `M00012` yields pooled OR 3.67, $p=0.3711$ (only 2 informative families); 10,000 within-family permutations yield $p=0.9446$. Replicates Phase 1 `family-module-tests.tsv` null finding (min $q=0.258$). | [`h7_family_stratified_tests.tsv`](h7_family_stratified_tests.tsv) |",
+        "| **Directional Replication Check (41A, `LB=True`)** | **CONSISTENT NULL** | Across $n=27$ prefix-41 cultures, aromatic catechol modules show no enrichment in Aromatic vs Basal (strain `M00568` **1/5 vs 3/22**, $p=1.0$; `M00569` **0/5 vs 0/22**, $p=1.0$; `M00551` **1/5 vs 3/22**, $p=1.0$). | [`h7_directional_41a_check.tsv`](h7_directional_41a_check.tsv) |",
         "",
         "**Overall H7 Recommendation: DOWNGRADE / STOP.** The biological hypothesis that replicated enrichment carbon substrates select for cognate catabolic functional guilds is **not supported** by the genomic data. Fitting global broth effects is non-identifiable. Within fixed-stratum comparisons, strain deduplication and phylogenetic conditioning eliminate apparent crude differences, yielding min FDR $q = 0.6308$ across all cognate endpoints and failing the prespecified effect size target (OR $\ge 3.0$, $q < 0.05$).",
         "",
@@ -62,7 +63,7 @@ def main():
         "",
         "## 2. Experimental Design, Confounding & Discordance Audit",
         "",
-        "*Source: [`h7_stratum_table.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_stratum_table.tsv), [`h7_discordance_audit.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_discordance_audit.tsv), and [`h7_culture_inventory.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_culture_inventory.tsv)*",
+        "*Source: [`h7_stratum_table.tsv`](h7_stratum_table.tsv), [`h7_discordance_audit.tsv`](h7_discordance_audit.tsv), and [`h7_culture_inventory.tsv`](h7_culture_inventory.tsv)*",
         "",
         "1. **Complete Confounding of LB Broth with Substrate Class:**",
         "   - Across the entire cohort of 126 named cultures (139 sequencing folders), there are **21 prefix-by-substrate strata** (`design-overlap.json`).",
@@ -87,7 +88,7 @@ def main():
         "",
         "## 3. Biochemical Specificity & Mechanistic Module Audit",
         "",
-        "*Source: [`h7_biochemical_module_audit.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_biochemical_module_audit.tsv)*",
+        "*Source: [`h7_biochemical_module_audit.tsv`](h7_biochemical_module_audit.tsv)*",
         "",
         "The coordinator decision gate mandates verifying biochemical specificity between each tested KEGG module and the actual supplied carbon substrate. Two proposed candidate modules are disqualified as non-cognate assays:",
         "",
@@ -108,7 +109,7 @@ def main():
         "",
         "## 4. Fixed-Stratum Substrate Filtering Test Results",
         "",
-        "*Source: [`h7_test_statistics.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_test_statistics.tsv)*",
+        "*Source: [`h7_test_statistics.tsv`](h7_test_statistics.tsv)*",
         "",
         "### A. Sub-experiment 60A: Aromatic vs Basal (`prefix=60, LB=True`)",
         "Primary analysis excludes ambiguous cultures ($n=16$ Aromatic cultures vs $n=35$ Basal cultures):",
@@ -142,7 +143,7 @@ def main():
         "",
         "## 5. Discordance Sensitivity Analysis",
         "",
-        "*Source: [`h7_test_statistics.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_test_statistics.tsv)*",
+        "*Source: [`h7_test_statistics.tsv`](h7_test_statistics.tsv)*",
         "",
         "To test whether results depend on how the four ambiguous cultures (`60-CO-Gs`, `60-NaB-A`, `60-MO-A`, `60-MO-M`) are classified, all contrasts were re-evaluated under both alternative codings:",
         "",
@@ -163,7 +164,7 @@ def main():
         "",
         "## 6. Taxonomic Sorting & Phylogenetic Confounding",
         "",
-        "*Source: [`h7_family_stratified_tests.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_family_stratified_tests.tsv)*",
+        "*Source: [`h7_family_stratified_tests.tsv`](h7_family_stratified_tests.tsv)*",
         "",
         "1. **Substrates Sort Whole Phylogenetic Families:**",
         "   - In 60A (`LB=True`), Basal medium is heavily dominated by spore-forming Firmicutes (*Bacillaceae*, 28 strict MAGs; *Amphibacillaceae*, 10 strict MAGs).",
@@ -201,7 +202,7 @@ def main():
         "",
         "## 7. Directional Replication in Prefix 41 (41A)",
         "",
-        "*Source: [`h7_directional_41a_check.tsv`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/h7_directional_41a_check.tsv)*",
+        "*Source: [`h7_directional_41a_check.tsv`](h7_directional_41a_check.tsv)*",
         "",
         "Prefix 41 contains $n=27$ cultures, all grown with LB (`LB=True`), spanning Basal ($n=17$), Aromatic ($n=6$), and Hydrocarbon ($n=4$). Testing whether the 60A aromatic comparison directionally replicates in 41A:",
         "",
@@ -232,7 +233,7 @@ def main():
         "",
         "## 9. Retained Artifact Inventory & Checksums",
         "",
-        "*Generated directly from disk via [`build_h7_manifest.py`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/build_h7_manifest.py) and [`verify_h7_outputs.py`](file:///home/leechuck/Public/software/empty-quarter-workbench/enrichment-paper/argon-tests-20261014/H7/verify_h7_outputs.py)*",
+        "*Generated directly from disk via [`build_h7_manifest.py`](build_h7_manifest.py) and [`verify_h7_outputs.py`](verify_h7_outputs.py)*",
         "",
         "### A. Retained Input Artifacts",
         "| Input File Path | Size (Bytes) | SHA256 Checksum |",
@@ -240,7 +241,7 @@ def main():
     ]
 
     for inp in input_manifest:
-        lines.append(f"| [`{inp['path']}`](file://{ROOT / inp['path']}) | {inp['size_bytes']:,} | `{inp['sha256']}` |")
+        lines.append(f"| [`{inp['path']}`]({inp['path']}) | {inp['size_bytes']:,} | `{inp['sha256']}` |")
 
     lines.extend([
         "",
@@ -277,7 +278,7 @@ def main():
         if fname in ["RESULT.md", "verification_digest.json"]:
             continue
         desc = descriptions.get(fname, "H7 analysis artifact")
-        lines.append(f"| [`{fname}`](file://{H7_DIR / fname}) | {meta['size_bytes']:,} | {meta['line_count']} | `{meta['sha256']}` | {desc} |")
+        lines.append(f"| [`{fname}`]({fname}) | {meta['size_bytes']:,} | {meta['line_count']} | `{meta['sha256']}` | {desc} |")
 
     result_path = H7_DIR / "RESULT.md"
     result_path.write_text("\n".join(lines) + "\n", encoding="utf-8")

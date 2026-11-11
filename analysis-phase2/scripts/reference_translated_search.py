@@ -14,7 +14,7 @@ def fasta(f):
  if name is not None:yield name,''.join(seq)
 cases={'C-27.9':{'K06718','K00836','K06720','K10674'},'P-G.22':{'K02000','K02001','K02002','K05845','K05846','K05847'},'NaB-G.1':{'K01546','K01547','K01548'},'D16_ont.3':{'K01546','K01547','K01548','K00036','K00033','K01057'}}
 evidence=read(p/'analysis/metabolism-summary-v1/gene-profile-evidence.tsv');panels=read(p/'analysis/metabolism-summary-v1/reference-panels.tsv');manifest=[];best=[]
-exe='/ibex/scratch/projects/c2014/rob/miniconda3/envs/gapseq-env/bin/tblastn';fields='qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen'.split()
+exe=os.path.expandvars('${CONDA_ROOT}/envs/gapseq-env/bin/tblastn');fields='qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen'.split()
 for focal,kos in cases.items():
  seqs=dict(fasta(u/'proteins'/(focal+'.faa')));queries={r['protein'] for r in evidence if r['genome']==focal and r['ko'] in kos and float(r['ratio'])>=1}
  q=o/(focal+'.queries.faa');q.write_text(''.join('>'+n+'\n'+seqs[n].rstrip('*')+'\n' for n in sorted(queries)))

@@ -1,6 +1,6 @@
 # Reproducibility Bundle: Genomic organization of osmotic-homeostasis systems in bacteria recovered from Empty Quarter enrichments
 
-**Authors:** Krishnakumar Sivakumar, Tiannyu Wang, Marwa Abdelhakim, Alejandra Lopez-Velazquez, Rund Tawfiq, Magnus Rueping, and Robert Hoehndorf  
+**Authors:** Krishnakumar Sivakumar, Tiannyu Wang, Marwa Abdelhakim, Kexin Niu, Alejandra Lopez-Velazquez, Rund Tawfiq, Magnus Rueping, and Robert Hoehndorf  
 **ENA Study:** `PRJEB111735`
 
 ## Relation to the Rub' al-Khali Pangenome Reference
@@ -19,6 +19,10 @@ The Rub' al-Khali Pangenome Reference (RAK-PR; Lopez Velazquez and Hoehndorf, "C
    - `revision-20261020/sources/`: Source Bakta feature table (`C-27.9.tsv`) and assemblies (`D16_ont.3.fna`, `D16_pb.15.fna`) used by `scripts/revise_osmotic_evidence.py`.
    - `analysis-phase2/phylogeny-v1/`: 93-representative GTDB-Tk `bac120` marker alignment (`species93_bac120.faa`) and FastTree v2.2.0 Newick phylogeny (`species93_bac120.fasttree.nwk`).
    - `analysis-20261013/scripts/`, `analysis-phase2/scripts/`, and `analysis-phase2/argon-tests-v1/scripts/`: Archived upstream workflow scripts.
+
+## Site-specific paths
+
+The archived upstream workflow scripts were run on the KAUST IBEX cluster and on the authors' workstations. They read their locations from environment variables instead of absolute paths: `EQ_REPO_ROOT` (this bundle; default: resolved from the script location), `EQ_WORKBENCH_ROOT` (root of the original workbench tree used by the `argon-tests-v1` scripts; default: this bundle), `EQ_ANALYSIS_DIR` (H5 analysis directory; default `analysis`), `IBEX_SCRATCH` and `IBEX_PROJECT` (scratch and project storage holding `EmptyQuarter_Data/`), `EQ_FUNCTIONAL_ANALYSIS`, `EQ_METAGENOMICS_SCRATCH` and `EQ_REVIEW_LOOP_DIR` (original working trees), `CONDA_ROOT` (conda installation with the `instrain`, `gapseq-env` and `gtdbtk` environments), `GTDBTK_REFERENCE` (GTDB-Tk reference data), `EQ_GTDBTK_PYTHON` (Python of the `gtdbtk` environment; default `python3`) and `MINIMAP2` (default `minimap2`). The same placeholders (for example `${IBEX_SCRATCH}/EmptyQuarter_Data/...`) replace the cluster prefixes in the path columns of the provenance tables. None of these are needed for `run_all_checks.sh`.
 
 ## Quick Verification
 

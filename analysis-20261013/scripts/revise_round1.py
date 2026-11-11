@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
+import os
 from pathlib import Path
-P=Path('/home/leechuck/Documents/papers/empty-quarter-enrichment/main-body.tex')
+P=Path(os.environ.get("EQ_REPO_ROOT", str(Path(__file__).resolve().parents[2])))/"main-body.tex"
 s=P.read_text()
 s=s.replace('Genome-linked hypotheses for uncharacterised proteins near osmotic-homeostasis genes in Empty Quarter enrichment communities','Osmotic-homeostasis gene neighborhoods in genome-resolved Empty Quarter enrichment communities').replace('Working draft, 3 October 2026','Working draft, 13 October 2026')
 a=s.index('Gene neighborhoods can connect');b=s.index('\\end{abstract}',a)

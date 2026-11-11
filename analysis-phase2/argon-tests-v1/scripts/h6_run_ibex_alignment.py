@@ -27,7 +27,7 @@ from pathlib import Path
 
 def main():
     t0 = time.time()
-    out_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/home/hohndor/h6_alignment_output")
+    out_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("h6_alignment_output")
     out_dir.mkdir(parents=True, exist_ok=True)
 
     receipt = {
@@ -44,13 +44,13 @@ def main():
     THREADS = "8"
 
     # Reference paths
-    ref_d16_pb15 = "/ibex/scratch/projects/c2014/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/pb/assembly/mags/D16_pb.15/D16_pb.15.fa"
-    ref_d16_ont3 = "/ibex/scratch/projects/c2014/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/ont/assembly/mags/D16_ont.3/D16_ont.3.fa"
-    ref_d16_pb20 = "/ibex/scratch/projects/c2014/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/pb/assembly/mags/D16_pb.20/D16_pb.20.fa"
+    ref_d16_pb15 = os.path.expandvars("${IBEX_SCRATCH}/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/pb/assembly/mags/D16_pb.15/D16_pb.15.fa")
+    ref_d16_ont3 = os.path.expandvars("${IBEX_SCRATCH}/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/ont/assembly/mags/D16_ont.3/D16_ont.3.fa")
+    ref_d16_pb20 = os.path.expandvars("${IBEX_SCRATCH}/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/pb/assembly/mags/D16_pb.20/D16_pb.20.fa")
 
     # Reads paths
-    reads_d16_pb = "/ibex/scratch/projects/c2014/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/pb/fastq/D16_pb.fastq.gz"
-    reads_d16_ont = "/ibex/scratch/projects/c2014/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/ont/fastq/D16_ont.fastq.gz"
+    reads_d16_pb = os.path.expandvars("${IBEX_SCRATCH}/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/pb/fastq/D16_pb.fastq.gz")
+    reads_d16_ont = os.path.expandvars("${IBEX_SCRATCH}/EmptyQuarter_Data/processed/sequencing-results/enrichment/D16/ont/fastq/D16_ont.fastq.gz")
 
     bam_d16_pb15 = out_dir / "D16_pb15.bam"
     bam_d16_ont3 = out_dir / "D16_ont3.bam"

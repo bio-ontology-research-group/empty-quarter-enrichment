@@ -29,7 +29,7 @@ from collections import defaultdict
 from pathlib import Path
 
 # Paths on IBEX (or override via EQ_ANALYSIS_DIR)
-BASE_DIR = Path(os.environ.get("EQ_ANALYSIS_DIR", "/ibex/scratch/projects/c2014/rob/enrichment-review-loop-20261013/phase2/analysis"))
+BASE_DIR = Path(os.environ.get("EQ_ANALYSIS_DIR", "analysis"))
 PROTEIN_DIR = BASE_DIR / "uniform-metabolism-v1" / "proteins"
 EVIDENCE_TSV = BASE_DIR / "metabolism-summary-v1" / "gene-profile-evidence.tsv"
 PANELS_TSV = BASE_DIR / "metabolism-summary-v1" / "reference-panels.tsv"

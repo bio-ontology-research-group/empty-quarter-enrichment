@@ -17,6 +17,7 @@ Generate Figure 3 (comparative-loci.pdf / .png):
   Panel D (D1-D3): Paired PacBio HiFi and ONT per-base read depth and Phred base-quality (Q) profiles across the
            kdpA, ppgK, and malQ junction windows (S29, S34, S34b).
 """
+import os
 import csv
 import math
 from pathlib import Path
@@ -26,7 +27,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrow, Wedge, Patch
 
-BASE = Path("/home/leechuck/Documents/papers/empty-quarter-enrichment")
+BASE = Path(os.environ.get("EQ_REPO_ROOT", str(Path(__file__).resolve().parents[2])))
 OUT = BASE / "publication-figures"
 OUT.mkdir(exist_ok=True)
 

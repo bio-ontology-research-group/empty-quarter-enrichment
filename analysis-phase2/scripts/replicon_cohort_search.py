@@ -3,7 +3,7 @@
 from pathlib import Path
 import csv,json,hashlib,subprocess,sys,concurrent.futures,os
 p=Path(sys.argv[1]);base=Path(sys.argv[2]);o=p/'analysis/replicon-cohort-v1';o.mkdir(exist_ok=True);(o/'alignments').mkdir(exist_ok=True)
-sources=json.loads((base/'provenance/current-assembly-logs.json').read_text())['records'];query=p/'analysis/replicon-followup-v1/C-27.9-contig261.fna';fields='qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen slen'.split();blast='/ibex/scratch/projects/c2014/rob/miniconda3/envs/gapseq-env/bin/blastn'
+sources=json.loads((base/'provenance/current-assembly-logs.json').read_text())['records'];query=p/'analysis/replicon-followup-v1/C-27.9-contig261.fna';fields='qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen slen'.split();blast=os.path.expandvars('${CONDA_ROOT}/envs/gapseq-env/bin/blastn')
 # Mirror only provenance. Whole-assembly inputs are already frozen in base/frozen-inputs-v1.
 freeze=json.loads((base/'frozen-inputs-v1/manifest.json').read_text());sha_by_source={r['path']:r for r in freeze}
 def run(r):

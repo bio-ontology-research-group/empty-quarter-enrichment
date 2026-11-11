@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Audit biochemical specificity and mechanistic links between supplied substrates and proposed KEGG modules."""
 
+import os
 import csv
 from collections import defaultdict
 from pathlib import Path
 
-ROOT = Path("/home/leechuck/Public/software/empty-quarter-workbench")
+ROOT = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])))
 H7_DIR = ROOT / "enrichment-paper/argon-tests-20261014/H7"
 P2 = ROOT / "enrichment-paper/review-loop-20261013/phase2/analysis"
 

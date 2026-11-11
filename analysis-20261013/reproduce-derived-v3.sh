@@ -9,7 +9,7 @@ run_root=$2
 test ! -e "$run_root"
 mkdir -p "$run_root/scripts" "$run_root/reference-annotation-v1"
 run_root=$(realpath "$run_root")
-py=/ibex/scratch/projects/c2014/rob/miniconda3/envs/gtdbtk/bin/python
+py=${EQ_GTDBTK_PYTHON:-python3}   # python of the gtdbtk conda environment
 cp "$source_root"/scripts/*.py "$run_root/scripts/"
 for name in bakta-cohort-v1 bakta-families-v1 bakta-skani-v1; do
   ln -s "$source_root/$name" "$run_root/$name"

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Generate Figure 4 (via plot_fig4_recovery_and_strata) and Supplementary Figures S1 and S2."""
+import os
 import csv
 import sys
 from pathlib import Path
@@ -10,7 +11,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrow, Patch
 
-BASE = Path("/home/leechuck/Documents/papers/empty-quarter-enrichment")
+BASE = Path(os.environ.get("EQ_REPO_ROOT", str(Path(__file__).resolve().parents[2])))
 sys.path.insert(0, str(BASE / "analysis-phase2/scripts"))
 from plot_fig4_recovery_and_strata import build_figure_4
 

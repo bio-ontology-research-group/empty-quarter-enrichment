@@ -6,6 +6,7 @@ Outputs:
   - publication-figures/id-provenance-tree.pdf
   - publication-figures/id-provenance-tree.png
 """
+import os
 import csv
 import json
 from collections import Counter
@@ -17,7 +18,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 import numpy as np
 
-BASE = Path("/home/leechuck/Documents/papers/empty-quarter-enrichment")
+BASE = Path(os.environ.get("EQ_REPO_ROOT", str(Path(__file__).resolve().parents[2])))
 OUT = BASE / "publication-figures"
 OUT.mkdir(exist_ok=True)
 

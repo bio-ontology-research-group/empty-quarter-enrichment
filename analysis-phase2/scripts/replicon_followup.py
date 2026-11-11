@@ -14,7 +14,7 @@ def fasta(f):
  if name is not None:yield name,''.join(seq)
 def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
 query=o/'C-27.9-contig261.fna';seq=dict(fasta(u/'genomes/C-27.9.fna'))['contig_261'];query.write_text('>C27_contig261\n'+seq+'\n')
-rows=[];manifest=[];sources=json.loads((o/'assembly-sources.json').read_text());fields='qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen slen'.split();blast='/ibex/scratch/projects/c2014/rob/miniconda3/envs/gapseq-env/bin/blastn'
+rows=[];manifest=[];sources=json.loads((o/'assembly-sources.json').read_text());fields='qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen slen'.split();blast=os.path.expandvars('${CONDA_ROOT}/envs/gapseq-env/bin/blastn')
 for r in sources:
  tag=r['sample']+'_'+r['platform'];src=Path(r['resolved']);dst=o/'sources'/(tag+'.fna');shutil.copy2(src,dst);manifest.append(dict(tag=tag,source=str(src),copy=str(dst),sha256=sha(dst)))
  info=src.parent/'assembly_info.txt';idata={}

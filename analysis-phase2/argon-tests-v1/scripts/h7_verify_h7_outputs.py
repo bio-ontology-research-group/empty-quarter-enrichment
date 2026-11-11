@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Compute exact SHA256 checksums, byte sizes, and row counts for all retained H7 artifacts."""
 
+import os
 import hashlib
 import json
 from pathlib import Path
 
-ROOT = Path("/home/leechuck/Public/software/empty-quarter-workbench")
+ROOT = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])))
 H7_DIR = ROOT / "enrichment-paper/argon-tests-20261014/H7"
 
 def main():

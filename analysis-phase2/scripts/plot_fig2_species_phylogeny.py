@@ -7,6 +7,7 @@ Outputs:
   - publication-figures/species-phylogeny.pdf
   - publication-figures/species-phylogeny.png
 """
+import os
 import csv
 import math
 from collections import Counter
@@ -21,7 +22,7 @@ from matplotlib.collections import LineCollection
 from matplotlib.patches import Patch, Wedge
 import numpy as np
 
-BASE = Path("/home/leechuck/Documents/papers/empty-quarter-enrichment")
+BASE = Path(os.environ.get("EQ_REPO_ROOT", str(Path(__file__).resolve().parents[2])))
 OUT = BASE / "publication-figures"
 OUT.mkdir(exist_ok=True)
 

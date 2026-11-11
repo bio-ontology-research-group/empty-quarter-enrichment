@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
+import os
 from pathlib import Path
 import csv,json,hashlib,sys,collections,shutil
 p=Path(sys.argv[1]);u=p/'analysis/uniform-metabolism-v1';o=p/'analysis/case-evidence-v1';o.mkdir(exist_ok=True);(o/'sources').mkdir(exist_ok=True)
 cases={'C-27.9':[('contig_261',123374,145652),('contig_224',1990455,2011429)],'D16_ont.3':[('contig_401',1182961,1207295),('contig_401',783992,805467),('contig_401',3746705,3768273)],'NaB-G.1':[('contig_5278',3155590,3180035)],'P-G.22':[('contig_1219',1151414,1174484)]}
-root=Path('/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/annotation/enrichment');manifest=[];neighbours=[];contigstats=[];seqrecords=[];taxstats=[]
+root=Path(os.path.expandvars('${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/annotation/enrichment'));manifest=[];neighbours=[];contigstats=[];seqrecords=[];taxstats=[]
 def fasta(path):
  name=None;seq=[]
  for l in path.open():

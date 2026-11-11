@@ -19,7 +19,7 @@ for p in sorted((O/'download/ncbi_dataset/data').glob('GCF_*/*genomic.fna')):
 assert len([g for g in genomes if g['origin']=='reference'])==len(refsel)
 (O/'genomes.json').write_text(json.dumps(genomes,indent=2)+'\n')
 (O/'genomes.txt').write_text(''.join(g['fasta']+'\n' for g in genomes))
-PRO='/ibex/scratch/projects/c2014/rob/miniconda3/envs/instrain/bin/prodigal';HMM='/ibex/scratch/projects/c2014/rob/miniconda3/envs/gapseq-env/bin/hmmsearch'
+PRO=os.path.expandvars('${CONDA_ROOT}/envs/instrain/bin/prodigal');HMM=os.path.expandvars('${CONDA_ROOT}/envs/gapseq-env/bin/hmmsearch')
 for d in ['proteins','gff','logs','hmm']: (O/d).mkdir()
 def call(g):
  with open(O/'logs'/(g['id']+'.log'),'w') as f:subprocess.run([PRO,'-i',g['fasta'],'-a',str(O/'proteins'/(g['id']+'.faa')),'-o',str(O/'gff'/(g['id']+'.gff')),'-f','gff','-p','meta','-g','11','-m','-q'],stdout=f,stderr=f,check=True)
@@ -33,7 +33,7 @@ with open(O/'all-proteins.faa','w') as out:
    if line.startswith('>'):out.write('>'+g['id']+'|'+line[1:].split()[0]+'\n')
    else:out.write(line)
 KOS='K01546 K01547 K01548 K00836 K06718 K06720 K10674 K00108 K11440 K00499 K00130 K14085 K17755 K00697 K01087 K16055 K06044 K01236 K05343 K02000 K02001 K02002 K05845 K05846 K05847 K02168 K05020 K03451 K03762 K03498 K03499 K03549 K03282 K03442'.split()
-DB=Path('/ibex/scratch/projects/c2014/rob/metagenomics/databases/dram');thresholds={r['knum']:r for r in csv.DictReader(open(DB/'kofam_ko_list.tsv'),delimiter='\t')};models=[]
+DB=Path(os.path.expandvars('${EQ_METAGENOMICS_SCRATCH}/databases/dram'));thresholds={r['knum']:r for r in csv.DictReader(open(DB/'kofam_ko_list.tsv'),delimiter='\t')};models=[]
 for ko in KOS:
  p=DB/'kofam_profiles/profiles'/(ko+'.hmm');assert p.exists();assert thresholds[ko]['threshold']!='-';models.append(dict(ko=ko,path=str(p),sha256=sha(p),threshold_record=thresholds[ko]))
 (O/'models.json').write_text(json.dumps(models,indent=2)+'\n')
@@ -43,6 +43,6 @@ def search(m):
  return ko
 with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
  for ko in ex.map(search,models):print('searched',ko,flush=True)
-subprocess.run(['/ibex/scratch/projects/c2014/rob/miniconda3/envs/gtdbtk/bin/skani','triangle','-l',str(O/'genomes.txt'),'-t','16','--sparse','--min-af','15','-o',str(O/'ani.tsv')],check=True)
+subprocess.run([os.path.expandvars('${CONDA_ROOT}/envs/gtdbtk/bin/skani'),'triangle','-l',str(O/'genomes.txt'),'-t','16','--sparse','--min-af','15','-o',str(O/'ani.tsv')],check=True)
 inputs=[dict(id=g['id'],path=g['fasta'],sha256=sha(g['fasta'])) for g in genomes]
 (O/'receipt.json').write_text(json.dumps(dict(job=os.getenv('SLURM_JOB_ID'),script_sha256=sha(__file__),genomes=len(genomes),inputs=inputs,models=models,prodigal=PRO,hmmsearch=HMM,archive_sha256=sha(R/'reference-genomes.zip')),indent=2)+'\n')

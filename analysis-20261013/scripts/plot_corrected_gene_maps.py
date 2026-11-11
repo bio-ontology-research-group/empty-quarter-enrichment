@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
+import os
 import csv
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrow
-P=Path('/home/leechuck/Documents/papers/empty-quarter-enrichment')
+P=Path(os.environ.get("EQ_REPO_ROOT", str(Path(__file__).resolve().parents[2])))
 rows=list(csv.DictReader((P/'tables/gene-map-values.tsv').open(),delimiter='\t'))
 print(sorted({r['case_id'] for r in rows}))
 fig,axs=plt.subplots(3,1,figsize=(10,7),constrained_layout=True)

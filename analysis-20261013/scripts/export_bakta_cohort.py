@@ -4,7 +4,7 @@ import csv,gzip,json,os,sys,hashlib
 from pathlib import Path
 from collections import Counter
 from export_current_cohort import fasta,sha
-ROOT=Path('/ibex/scratch/projects/c2014/EmptyQuarter_Data')
+ROOT=Path(os.path.expandvars('${IBEX_SCRATCH}/EmptyQuarter_Data'))
 OUT=Path(sys.argv[1]);OUT.mkdir(parents=True,exist_ok=False)
 rows=[];inputs=[];counts=Counter()
 fields=['mag_id','sample_id','platform','contig','start','end','strand','locus','gene','product','dbxrefs','protein_length','protein_sha256','ko','eggnog_description','eggnog_og','eggnog_pfam']

@@ -28,7 +28,7 @@ import re
 from pathlib import Path
 from collections import defaultdict
 
-MINIMAP2_BIN = "/home/hohndor/bin/minimap2"
+MINIMAP2_BIN = os.environ.get("MINIMAP2", "minimap2")
 
 def read_fasta_dict(path):
     seqs = {}

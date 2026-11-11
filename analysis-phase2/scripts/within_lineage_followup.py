@@ -9,7 +9,7 @@ manifest=[]
 for g in ids:
  src=Path(inv[g]['fasta_path']);dst=o/'genomes'/(g+'.fna');shutil.copy2(src,dst);sha=hashlib.sha256(dst.read_bytes()).hexdigest();assert sha==frozen[str(src)]['sha256']
  manifest.append(dict(genome=g,source=str(src),sha256=sha))
-PRO='/ibex/scratch/projects/c2014/rob/miniconda3/envs/instrain/bin/prodigal';HMM='/ibex/scratch/projects/c2014/rob/miniconda3/envs/gapseq-env/bin/hmmsearch'
+PRO=os.path.expandvars('${CONDA_ROOT}/envs/instrain/bin/prodigal');HMM=os.path.expandvars('${CONDA_ROOT}/envs/gapseq-env/bin/hmmsearch')
 def gene(g):
  if g in ['C-27.9','D16_ont.3']:
   shutil.copy2(u/'proteins'/(g+'.faa'),o/'proteins'/(g+'.faa'));shutil.copy2(u/'gff'/(g+'.gff'),o/'gff'/(g+'.gff'));return

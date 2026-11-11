@@ -12,6 +12,7 @@ Generate Figure 4 (cohort-recovery-print.pdf / .png):
   Panel D: Fixed-stratum 60B (LB=False) organic acid vs. saccharide cognate pathway prevalence across
            un-deduplicated cultures (n=12 vs. 20) and dereplicated 99.9% ANI strains (n=30 vs. 40) (S36).
 """
+import os
 import csv
 from pathlib import Path
 import numpy as np
@@ -20,7 +21,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 
-BASE = Path("/home/leechuck/Documents/papers/empty-quarter-enrichment")
+BASE = Path(os.environ.get("EQ_REPO_ROOT", str(Path(__file__).resolve().parents[2])))
 OUT = BASE / "publication-figures"
 OUT.mkdir(exist_ok=True)
 

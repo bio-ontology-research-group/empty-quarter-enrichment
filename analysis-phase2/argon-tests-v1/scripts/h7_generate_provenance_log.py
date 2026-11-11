@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Generate provenance.log directly from disk data and verification digests."""
 
+import os
 import json
 import platform
 import sys
 from pathlib import Path
 
-ROOT = Path("/home/leechuck/Public/software/empty-quarter-workbench")
+ROOT = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])))
 H7_DIR = ROOT / "enrichment-paper/argon-tests-20261014/H7"
 
 def main():

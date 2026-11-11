@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Build frozen stratum table and culture inventory for H7 testing."""
 
+import os
 import csv
 import json
 from collections import defaultdict, Counter
 from pathlib import Path
 
-ROOT = Path("/home/leechuck/Public/software/empty-quarter-workbench")
+ROOT = Path(os.environ.get("EQ_WORKBENCH_ROOT", str(Path(__file__).resolve().parents[3])))
 H7_DIR = ROOT / "enrichment-paper/argon-tests-20261014/H7"
 P1 = ROOT / "enrichment-paper/review-loop-20261013/analysis"
 

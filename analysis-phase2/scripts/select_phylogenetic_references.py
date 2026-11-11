@@ -6,7 +6,7 @@ from collections import defaultdict
 from Bio import Phylo
 P=Path(sys.argv[1]);BASE=Path(sys.argv[2]);OUT=P/'analysis/reference-selection-v1';OUT.mkdir(parents=True,exist_ok=False)
 R=BASE/'analysis';focal=list(csv.DictReader(open(R/'catalog-audit-v2/unassigned-species-representatives.tsv'),delimiter='\t'));wanted={r['mag_id'] for r in focal}
-TREE=Path('/ibex/scratch/projects/c2014/rob/functional_analysis/02_taxonomy/gtdbtk/classify');trees=sorted(TREE.glob('gtdbtk.bac120.classify.tree.*.tree'));selected=defaultdict(dict);found=set();tree_inputs=[]
+TREE=Path(os.path.expandvars('${EQ_FUNCTIONAL_ANALYSIS}/02_taxonomy/gtdbtk/classify'));trees=sorted(TREE.glob('gtdbtk.bac120.classify.tree.*.tree'));selected=defaultdict(dict);found=set();tree_inputs=[]
 sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def accession(label):
  m=re.search(r'GC[AF]_\d+\.\d+',label or '');return m.group(0) if m else None
@@ -40,7 +40,7 @@ for r in focal:
    except ValueError:continue
  for ani,acc in sorted(entries,reverse=True)[:5]:add(q,acc,'recorded_related_ANI',ani,'unassigned-species-representatives.tsv')
 # If tip is absent or fewer than three explicit references, deterministic same-rank fallback.
-taxp=Path('/ibex/reference/KSL/gtdb-tk/release226/taxonomy/gtdb_taxonomy.tsv');tax={}
+taxp=Path(os.path.expandvars('${GTDBTK_REFERENCE}/release226/taxonomy/gtdb_taxonomy.tsv'));tax={}
 if not taxp.exists():
  candidates=list(taxp.parent.glob('*'));taxp=next((p for p in candidates if 'bac120' in p.name),taxp)
 with open(taxp) as f:

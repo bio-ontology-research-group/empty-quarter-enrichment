@@ -26,7 +26,7 @@ for g in refs:
  if not dest.exists():shutil.copy2(src,dest)
  genomes.append(dict(id=g,origin='reference',focal=False,fasta=str(dest),source=str(src),sha256=sha(dest),taxonomy='',completeness='',contamination=''))
 (O/'genomes.json').write_text(json.dumps(genomes,indent=2)+'\n');(O/'missing-downloads.json').write_text(json.dumps(missing,indent=2)+'\n');(O/'genomes.txt').write_text(''.join(g['fasta']+'\n' for g in genomes))
-PRO='/ibex/scratch/projects/c2014/rob/miniconda3/envs/instrain/bin/prodigal';HMM='/ibex/scratch/projects/c2014/rob/miniconda3/envs/gapseq-env/bin/hmmsearch';SKANI='/ibex/scratch/projects/c2014/rob/miniconda3/envs/gtdbtk/bin/skani'
+PRO=os.path.expandvars('${CONDA_ROOT}/envs/instrain/bin/prodigal');HMM=os.path.expandvars('${CONDA_ROOT}/envs/gapseq-env/bin/hmmsearch');SKANI=os.path.expandvars('${CONDA_ROOT}/envs/gtdbtk/bin/skani')
 workers=min(32,max(1,int(os.getenv('SLURM_CPUS_PER_TASK','16'))//2))
 def call(g):
  done=O/'logs'/(g['id']+'.gene.ok')
@@ -42,7 +42,7 @@ with open(O/'all-proteins.faa','w') as out:
   for line in open(O/'proteins'/(g['id']+'.faa')):
    if line.startswith('>'):out.write('>'+g['id']+'|'+line[1:].split()[0]+'\n');protein_count+=1
    else:out.write(line)
-DB=Path('/ibex/scratch/projects/c2014/rob/metagenomics/databases/dram');thp=DB/'kofam_ko_list.tsv';ths={r['knum']:r for r in rd(thp)};models=[];unassayed=[]
+DB=Path(os.path.expandvars('${EQ_METAGENOMICS_SCRATCH}/databases/dram'));thp=DB/'kofam_ko_list.tsv';ths={r['knum']:r for r in rd(thp)};models=[];unassayed=[]
 shutil.copy2(thp,O/'models/kofam_ko_list.tsv')
 for ko in (P/'analysis/module-definitions-v1/kos.txt').read_text().split():
  src=DB/'kofam_profiles/profiles'/(ko+'.hmm')
