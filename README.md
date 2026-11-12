@@ -39,3 +39,7 @@ uv run python scripts/revise_osmotic_evidence.py --check
 uv run python analysis-phase2/argon-tests-v1/reproduce_h4_h7_tables.py
 uv run python scripts/plot_narrative_figures.py
 ```
+
+## Checksums of scripts in provenance receipts
+
+The cluster scripts in this package read their locations from environment variables. Script checksums recorded in the provenance receipts are those of these path-neutral scripts, so every recorded checksum can be verified against a file in this package.
