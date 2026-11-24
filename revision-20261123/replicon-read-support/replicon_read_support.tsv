@@ -1,0 +1,12 @@
+measure	value
+replicon_length	193401
+reads_mapq20_primary	609
+mean_depth	16.53
+min_depth_whole_replicon_100bp_steps	6
+reads_spanning_circular_junction_pm500bp	10
+reads_spanning_circular_junction_pm2kb	7
+min_depth_kdp_to_ect_interval	10
+min_reads_spanning_any_5kb_window_in_interval	6
+min_reads_spanning_any_10kb_window_in_interval	4
+longest_alignment_overlapping_interval	89508
+reads_spanning_whole_interval	1

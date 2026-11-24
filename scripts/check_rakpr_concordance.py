@@ -25,9 +25,9 @@ for r in xw:
         assert q['quality_tier'] == r['rakpr_quality_tier'], r['enrichment_genome_id']
         assert q['ena_run_accession'] == r['ena_run_accession'], r['enrichment_genome_id']
         assert q['ena_assembly_accession'] == r['ena_genome_assembly_accession'], r['enrichment_genome_id']
-        if r['rakpr_drep171_cluster_id'] != 'NA':
-            assert q['drep_species_cluster'] == r['rakpr_drep171_cluster_id'], r['enrichment_genome_id']
-            clusters += 1
+        assert q['drep_species_cluster'] == r['rakpr_drep171_cluster_id'], r['enrichment_genome_id']
+        assert (q['is_representative'] == 'true') == (r['is_rakpr_drep171_representative'] == 'True'), r['enrichment_genome_id']
+        clusters += 1
         in_cat += 1
         strict += r['in_strict_380'] == 'True'
     else:
@@ -35,7 +35,7 @@ for r in xw:
         assert r['in_strict_380'] == 'False', r['enrichment_genome_id']
         below += 1
 n_enrichment = sum(r['cultivation_track'] == 'selective enrichment' for r in cat.values())
-assert (len(xw), in_cat, below, strict, n_enrichment) == (1036, 520, 516, 380, 520)
+assert (len(xw), in_cat, below, strict, n_enrichment, clusters) == (1036, 520, 516, 380, 520, 520)
 print(f"RAK-PR concordance: {len(xw)} exported genomes; {in_cat} in the RAK-PR catalogue with matching tier, "
-      f"run and assembly accession ({clusters} with a recorded species cluster, all matching); {below} listed "
+      f"run and assembly accession (all {clusters} with matching species cluster and representative flag); {below} listed "
       f"by RAK-PR below its quality threshold; all {strict} strict-screen genomes are RAK-PR catalogue genomes.")

@@ -1,6 +1,6 @@
 # Reproducibility Bundle: Genomic organization of osmotic-homeostasis systems in bacteria recovered from Empty Quarter enrichments
 
-**Authors:** Krishnakumar Sivakumar, Tiannyu Wang, Marwa Abdelhakim, Kexin Niu, Alejandra Lopez-Velazquez, Rund Tawfiq, Magnus Rueping, and Robert Hoehndorf  
+**Authors:** Krishnakumar Sivakumar, Tiannyu Wang, Kexin Niu, Marwa Abdelhakim, Alejandra Lopez-Velazquez, Rund Tawfiq, Magnus Rueping, and Robert Hoehndorf  
 **ENA Study:** `PRJEB111735`
 
 ## Relation to the Rub' al-Khali Pangenome Reference

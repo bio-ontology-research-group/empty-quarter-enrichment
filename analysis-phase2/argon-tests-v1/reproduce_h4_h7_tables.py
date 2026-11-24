@@ -293,7 +293,9 @@ def main():
     assert sum(1 for r in s38c if r["in_broader_545"] == "True") == 545
     assert sum(1 for r in s38c if r["in_rakpr_catalogue_520"] == "True") == 520
     assert sum(1 for r in s38c if r["in_strict_380"] == "True") == 380
-    assert sum(1 for r in s38c if r["is_rakpr_drep171_representative"] == "True") == 108
+    assert sum(1 for r in s38c if r["is_rakpr_drep171_representative"] == "True") == 113
+    cat_clusters = [r["rakpr_drep171_cluster_id"] for r in s38c if r["in_rakpr_catalogue_520"] == "True"]
+    assert "NA" not in cat_clusters and len(cat_clusters) == 520 and len(set(cat_clusters)) == 119
     tier_counts = Counter(r["rakpr_quality_tier"] for r in s38c)
     assert tier_counts == {"EXCLUDED_QC": 516, "HQ": 336, "MQ": 184}
     strict_tier_counts = Counter(r["rakpr_quality_tier"] for r in s38c if r["in_strict_380"] == "True")
