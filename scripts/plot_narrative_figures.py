@@ -14,9 +14,44 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "publication-figures"
 BLUE, ORANGE, GREEN, GREY = "#286a9b", "#cf7435", "#328578", "#aab3bb"
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9,
+plt.rcParams.update({"font.family": "DejaVu Sans", "mathtext.fontset": "dejavusans", "font.size": 9,
                      "axes.spines.top": False, "axes.spines.right": False,
                      "pdf.fonttype": 42, "axes.titlelocation": "left"})
+
+
+def fmt_gtdb_taxon(name):
+    """Italicize named bacterial genus/species epithets while keeping GTDB suffixes and placeholders upright."""
+    parts = name.split()
+    out = []
+    for part in parts:
+        if "_" in part:
+            base, suffix = part.split("_", 1)
+            if base.isalpha() and not base.isupper():
+                out.append(rf"$\mathit{{{base}}}$_{suffix}")
+            else:
+                out.append(part)
+        elif part.startswith("sp") and part[2:].isdigit():
+            out.append(part)
+        elif part.isalpha() and not part.isupper():
+            out.append(rf"$\mathit{{{part}}}$")
+        else:
+            out.append(part)
+    return " ".join(out)
+
+
+def fmt_lineage_label(tax, mag_id):
+    """Format concise genus-or-family taxonomy + bin identifier for Fig. 2A."""
+    genus = tax.get("g", "")
+    family = tax.get("f", "")
+    if genus:
+        base = genus.split("_", 1)[0]
+        if base.isalpha() and not base.isupper():
+            t = fmt_gtdb_taxon(genus)
+        else:
+            t = genus
+    else:
+        t = family or "Unclassified"
+    return f"{t} ({mag_id})"
 
 
 def read(path):
@@ -89,7 +124,7 @@ def study():
     labels, a, b = [], [], []
     for r in rows:
         tax = json.loads(r["taxa"])[0].split(";")[-1][3:]
-        labels.append(tax.replace("_", " "))
+        labels.append(fmt_gtdb_taxon(tax))
         names = json.loads(r["names"])
         a.append(sum(n.startswith("41-") for n in names))
         b.append(sum(n.startswith("60-") for n in names))
@@ -117,8 +152,8 @@ MODULES = {
 
 
 def repertoire():
-    fig = plt.figure(figsize=(8, 8), layout="constrained")
-    gs = fig.add_gridspec(2, 2, width_ratios=[1.2, 1], height_ratios=[3.3, 1])
+    fig = plt.figure(figsize=(9.5, 8.2), layout="constrained")
+    gs = fig.add_gridspec(2, 2, width_ratios=[1.35, 1], height_ratios=[3.3, 1])
     ax = fig.add_subplot(gs[:, 0])
     focal = sorted(table("S10"), key=lambda r: (r["classification"], r["mag_id"]))
     calls = {(r["genome"], r["module"]): r["complete_lower"] == "True"
@@ -131,11 +166,15 @@ def repertoire():
     labels = []
     for i, r in enumerate(focal):
         tax = dict(x.split("__", 1) for x in r["classification"].split(";"))
-        labels.append(r["mag_id"])
+        labels.append(fmt_lineage_label(tax, r["mag_id"]))
         if r["mag_id"] == "D16_ont.3":
             ax.add_patch(Rectangle((mids.index("KdpABC")-.5, i-.5), 1, 1,
                                    fill=False, edgecolor=ORANGE, linewidth=2.5))
-    ax.set_yticks(np.arange(len(focal)), labels, fontsize=9)
+        elif r["mag_id"] == "C-27.9":
+            for mod_id in ("M00033", "KdpABC", "ProP"):
+                ax.add_patch(Rectangle((mids.index(mod_id)-.5, i-.5), 1, 1,
+                                       fill=False, edgecolor="#2ca25f", linewidth=2.5))
+    ax.set_yticks(np.arange(len(focal)), labels, fontsize=8)
     short = ["EctABC", "BetAB", "OtsAB", "TreYZ", "TreS", "KdpABC",
              "Trk/Ktr", "ProU/OpuA", "OpuB/OpuC", "ProP", "BCCT",
              "Ectoine deg.", "Betaine deg."]
@@ -481,7 +520,7 @@ def supplementary():
             ax2.plot([i + offset, i + offset], [q25, q75], color="#0f172a", lw=1.2, zorder=4)
 
     ax2.set_xticks(range(4), bin_labels, fontsize=8.8)
-    ax2.set_ylim(78, 101)
+    ax2.set_ylim(68, 101)
     ax2.set_ylabel("Pair-level exact match (% across n = 32 pairs)")
     title(ax2, "B", "Pair-level distribution (median & IQR)")
     ax2.legend(loc="lower right", frameon=True, facecolor="white", edgecolor="#cbd5e1", fontsize=8.2)

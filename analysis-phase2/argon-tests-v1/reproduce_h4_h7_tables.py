@@ -284,9 +284,21 @@ def main():
                 assert abs(p_calc - float(r[f"{prefix}_fisher_p"])) <= 1e-9
 
     # 6. Crosswalk verification (S38, S38b, S38c)
+    s38 = load_tsv(argon_dir / "rakpr-enrichment-reconciliation.tsv")
     s38b = load_tsv(argon_dir / "rakpr-folder-run-biosample-crosswalk.tsv")
     s38c = load_tsv(argon_dir / "rakpr-genome-accession-and-cluster-crosswalk.tsv")
     assert len(s38b) == 147 and len(s38c) == 1036
+    co1_rows = [r for r in s38b if r["enrichment_folder"] == "CO-1"]
+    assert len(co1_rows) == 1 and co1_rows[0]["run_alias"] == "FAILED_ASSEMBLY_LOW_YIELD"
+    assert co1_rows[0]["platform"] == "OXFORD_NANOPORE"
+    assert not any("NA_UNSEQUENCED" in v for r in s38b for v in r.values())
+    assert not any("unsequenced" in v.lower() for r in s38 for v in r.values())
+    d3_s38b = [r for r in s38b if r["enrichment_folder"] == "D3"]
+    assert sum(int(r["strict_checkm2_genomes"]) for r in d3_s38b) == 17
+    d3_s38c = [r for r in s38c if r["enrichment_folder"] == "D3"]
+    assert sum(1 for r in d3_s38c if r["in_strict_380"] == "True") == 17
+    s38_by_key = {r["unit_key"]: r for r in s38}
+    assert "17 strict CheckM2" in s38_by_key["genome_bearing_named_enrichment_cultures"]["rakpr_companion_mapping"]
     assert sum(int(r["raw_exported_genomes"]) for r in s38b) == 1036
     assert sum(int(r["rakpr_catalogue_genomes"]) for r in s38b) == 520
     assert sum(int(r["strict_checkm2_genomes"]) for r in s38b) == 380

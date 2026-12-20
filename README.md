@@ -1,11 +1,11 @@
-# Reproducibility Bundle: Genomic organization of osmotic-homeostasis systems in bacteria recovered from Empty Quarter enrichments
+# Reproducibility Bundle: Replicon linkage and coding-sequence integrity at genetic loci associated with osmotic homeostasis in Empty Quarter bacteria
 
-**Authors:** Krishnakumar Sivakumar, Tiannyu Wang, Kexin Niu, Marwa Abdelhakim, Alejandra Lopez-Velazquez, Rund Tawfiq, Magnus Rueping, and Robert Hoehndorf  
+**Authors:** Krishnakumar Sivakumar, Tiannyu Wang, Alejandra Lopez-Velazquez, Kexin Niu, Marwa Abdelhakim, Rund Tawfiq, Magnus Rueping, and Robert Hoehndorf  
 **ENA Study:** `PRJEB111735`
 
 ## Relation to the Rub' al-Khali Pangenome Reference
 
-The Rub' al-Khali Pangenome Reference (RAK-PR; Lopez Velazquez and Hoehndorf, "Cultured bacterial genomes, pangenome graphs and a knowledge graph from the Rub' al-Khali"; ENA study `PRJEB111735`; Zenodo `10.5281/zenodo.23880198`) is the reference record for the cultures, sequencing runs, assemblies, quality tiers and species clusters analysed here. The genomes of this study are the RAK-PR assemblies. `rakpr/` holds the RAK-PR deposit tables, and `scripts/check_rakpr_concordance.py` confirms that all 1,036 exported genomes of Suppl. Table S38c agree with them: 520 are RAK-PR catalogue genomes with matching quality tier, run and assembly accession, including all 380 strict-screen genomes, and 516 are listed by RAK-PR below its quality threshold.
+The Rub' al-Khali Pangenome Reference (RAK-PR v1.0.0, frozen at 722 genomes; Lopez-Velazquez et al., "Cultured bacterial genomes, pangenome graphs and a knowledge graph from the Rub' al-Khali"; ENA study `PRJEB111735`) is the reference record for the cultures, sequencing runs, assemblies, quality tiers and species clusters analysed here. The genomes of this study are the RAK-PR assemblies. `rakpr/` holds the RAK-PR deposit tables, and `scripts/check_rakpr_concordance.py` confirms that all 1,036 exported genomes of Suppl. Table S38c agree with them: 520 are RAK-PR catalogue genomes with matching quality tier, run and assembly accession, including all 380 strict-screen genomes, and 516 are listed by RAK-PR below its quality threshold.
 
 ## Contents
 
@@ -15,6 +15,9 @@ The Rub' al-Khali Pangenome Reference (RAK-PR; Lopez Velazquez and Hoehndorf, "C
    - `scripts/revise_osmotic_evidence.py`: Recomputes the targeted split-`kdpA` coding-integrity sensitivity (`S39`–`S40`), extracts the complete `C-27.9` secondary-replicon Bakta feature table (`S41`) and `malQ` local sequence contexts (`S42`) from `revision-20261020/sources/`, and verifies all input/output SHA-256 digests (`--check`).
    - `analysis-phase2/argon-tests-v1/reproduce_h4_h7_tables.py`: Verifies the SHA-256 checksums of all 55 indexed tables in `table-index.tsv` and recomputes the retained-summary assertions, 13 osmotic-module contrasts (`S31`), 4 composite contrasts (`S31b`), 5 lineage-level protein isoelectric-point OLS models (`S32c`), within-stratum substrate Fisher tests (`S36`–`S36b`), and companion-catalogue crosswalk totals (`S38`–`S38c`).
    - `scripts/plot_narrative_figures.py`: Rebuilds all four main figures (`publication-figures/study-recovery.pdf`, `osmotic-repertoires.pdf`, `replicon-organization.pdf`, `coding-integrity.pdf`) and all four supplementary figures (`supplement-span-accounting.pdf`, `supplement-recovery.pdf`, `current-gene-maps-print.pdf`, `platform-concordance-print.pdf`) directly from the indexed tables.
+   - `scripts/audit_osmotic_linkage.py`: Recomputes the whole-panel EctABC/KdpABC/ProP linkage census (`S43`, `revision-20261105/osmotic-linkage-census.tsv`) from the frozen KOfam hit tables.
+   - `scripts/check_rakpr_concordance.py`: Verifies all 1,036 exported genome records against the frozen 722-genome RAK-PR deposit tables in `rakpr/`.
+   - `scripts/check_manuscript_numbers.py`: Verifies key reported quantities and bounds (`S38`–`S43`, `CO-1` status, `D3=17`, CI bounds `<= 0.24`, `193,401` bp, `520`/`380`/`93`) against the indexed tables (and against `manuscript-text.tex` when run from the manuscript repository).
 3. **Source Sequence Extracts and Phylogeny**
    - `revision-20261020/sources/`: Source Bakta feature table (`C-27.9.tsv`) and assemblies (`D16_ont.3.fna`, `D16_pb.15.fna`) used by `scripts/revise_osmotic_evidence.py`.
    - `analysis-phase2/phylogeny-v1/`: 93-representative GTDB-Tk `bac120` marker alignment (`species93_bac120.faa`) and FastTree v2.2.0 Newick phylogeny (`species93_bac120.fasttree.nwk`).
