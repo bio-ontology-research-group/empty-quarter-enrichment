@@ -46,3 +46,9 @@ uv run python scripts/plot_narrative_figures.py
 ## Checksums of scripts in provenance receipts
 
 The cluster scripts in this package read their locations from environment variables. Script checksums recorded in the provenance receipts are those of these path-neutral scripts, so every recorded checksum can be verified against a file in this package.
+
+## Analyses of 21 December 2026 (`revision-20261221/`)
+
+- `scripts/symmetric_integrity_sensitivity.py`: one coding-integrity rule for KdpABC in every focal and reference genome, a block bootstrap of the 13 module contrasts, and the structure of the reference panels. Outputs: `kdp-symmetric-integrity*.tsv`, `module-contrast-block-bootstrap.tsv`, `reference-panel-structure.tsv`.
+- `readsupport.sbatch`, `pile.py`, `span.py`: base-level read support at the kdpA, malQ and ppgK loci with reads of both platforms on both assemblies of culture D16 (`allele_pileup.tsv`, `spanning.tsv`), and coverage of the C-27 secondary replicon by D13 HiFi reads (`d13hifi_contig261_cov1kb.tsv`). Columns of `allele_pileup.tsv`: label, contig, position, reference base, depth, matching reads, mismatching reads, reads with a deletion, insertion starts, deletion starts, inside the gap (0/1).
+- `revision-20261105/`: whole-panel linkage census (Table S43).
