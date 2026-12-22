@@ -9,11 +9,11 @@ The Rub' al-Khali Pangenome Reference (RAK-PR v1.0.0, frozen at 722 genomes; Lop
 
 ## Contents
 
-1. **`table-index.tsv` and 55 Supporting Tables (`S1`–`S43`)**
-   - All 55 supporting TSV tables are stored both at their exact repository-relative paths (`tables/`, `analysis-20261013/`, `analysis-phase2/`, `revision-20261020/`) for automated script execution and in a flat **`supplementary-tables/`** directory (`S01_...` through `S43_...`) with **`supplementary-tables/MANIFEST.tsv`** for direct browsing.
+1. **`table-index.tsv` and 63 Supporting Tables (`S1`–`S51`)**
+   - All 63 supporting TSV tables are stored both at their exact repository-relative paths (`tables/`, `analysis-20261013/`, `analysis-phase2/`, `revision-20261020/`) for automated script execution and in a flat **`supplementary-tables/`** directory (`S01_...` through `S43_...`) with **`supplementary-tables/MANIFEST.tsv`** for direct browsing.
 2. **Primary Verifiers and Figure Generator**
    - `scripts/revise_osmotic_evidence.py`: Recomputes the targeted split-`kdpA` coding-integrity sensitivity (`S39`–`S40`), extracts the complete `C-27.9` secondary-replicon Bakta feature table (`S41`) and `malQ` local sequence contexts (`S42`) from `revision-20261020/sources/`, and verifies all input/output SHA-256 digests (`--check`).
-   - `analysis-phase2/argon-tests-v1/reproduce_h4_h7_tables.py`: Verifies the SHA-256 checksums of all 55 indexed tables in `table-index.tsv` and recomputes the retained-summary assertions, 13 osmotic-module contrasts (`S31`), 4 composite contrasts (`S31b`), 5 lineage-level protein isoelectric-point OLS models (`S32c`), within-stratum substrate Fisher tests (`S36`–`S36b`), and companion-catalogue crosswalk totals (`S38`–`S38c`).
+   - `analysis-phase2/argon-tests-v1/reproduce_h4_h7_tables.py`: Verifies the SHA-256 checksums of all 63 indexed tables in `table-index.tsv` and recomputes the retained-summary assertions, 13 osmotic-module contrasts (`S31`), 4 composite contrasts (`S31b`), 5 lineage-level protein isoelectric-point OLS models (`S32c`), within-stratum substrate Fisher tests (`S36`–`S36b`), and companion-catalogue crosswalk totals (`S38`–`S38c`).
    - `scripts/plot_narrative_figures.py`: Rebuilds all four main figures (`publication-figures/study-recovery.pdf`, `osmotic-repertoires.pdf`, `replicon-organization.pdf`, `coding-integrity.pdf`) and all four supplementary figures (`supplement-span-accounting.pdf`, `supplement-recovery.pdf`, `current-gene-maps-print.pdf`, `platform-concordance-print.pdf`) directly from the indexed tables.
    - `scripts/audit_osmotic_linkage.py`: Recomputes the whole-panel EctABC/KdpABC/ProP linkage census (`S43`, `revision-20261105/osmotic-linkage-census.tsv`) from the frozen KOfam hit tables.
    - `scripts/check_rakpr_concordance.py`: Verifies all 1,036 exported genome records against the frozen 722-genome RAK-PR deposit tables in `rakpr/`.
@@ -51,6 +51,6 @@ The cluster scripts in this package read their locations from environment variab
 
 - `scripts/coding_integrity_all_modules.py`: coding-integrity rules (internal splits, genes at contig ends) applied to every focal and reference genome and all 13 osmotic modules, re-evaluated from the module definitions in `analysis-phase2/module-definitions-v1/`. Outputs: `coding-integrity-all-modules.tsv`, `coding-integrity-calls-lost.tsv`, `coding-integrity-hit-classes.tsv`.
 - `scripts/module_contrast_block_bootstrap.py`: block bootstrap of the 13 module contrasts and the structure of the reference panels. Outputs: `module-contrast-block-bootstrap.tsv`, `reference-panel-structure.tsv`.
-- `scripts/split_screen_reference_only.py`: KO categories with a split prediction only in reference genomes (`split-screen-reference-only.tsv`).
+- `scripts/split_screen.py`: the split-prediction screen (Table S33) and the KO categories split only in reference genomes (`split-screen-reference-only.tsv`).
 - `readsupport.sbatch`, `competitive.sbatch`, `replicon_vs_public.sbatch`, `pile.py`, `span.py`: cluster jobs for base-level read support at the kdpA, malQ and ppgK loci and at the split predictions of two low-depth genomes, with reads aligned to single genomes and to the whole culture assemblies, and for the comparison of the C-27.9 secondary replicon with the public plasmid CP141945.1. The jobs read the data folder from `EQ_ENRICHMENT_DATA`.
 - `revision-20261105/`: whole-panel linkage census (Table S43).

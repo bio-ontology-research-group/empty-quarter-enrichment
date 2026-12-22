@@ -79,7 +79,7 @@ def main():
     # PHASE 1: SHA-256 CHECKSUM MANIFEST VERIFICATION
     # =========================================================================
     idx_rows = load_tsv(root / "table-index.tsv")
-    assert len(idx_rows) == 55, f"Expected 55 rows in table-index.tsv, got {len(idx_rows)}"
+    assert len(idx_rows) == 63, f"Expected 63 rows in table-index.tsv, got {len(idx_rows)}"
     for r in idx_rows:
         p = root / r["path"]
         assert p.exists(), f"Missing indexed file: {p}"
@@ -264,7 +264,7 @@ def main():
     s33 = load_tsv(argon_dir / "h6-candidate-split-ko-audit.tsv")
     s34 = {r["locus_id"]: r for r in load_tsv(argon_dir / "h6-locus-read-evidence.tsv")}
     s34b = load_tsv(argon_dir / "h6-locus-pileup-summary.tsv")
-    assert len(s33) == 25 and sum(int(r["enr_genomes_with_split"]) for r in s33) == 140
+    assert len(s33) == 21 and sum(int(r["enr_genomes_with_split"]) for r in s33) == 92
     assert s34["D16_ont3_malQ_site"]["overlapping_reads"] == "67" and s34["D16_ont3_malQ_site"]["spanning_reads"] == "66"
     assert s34["D16_ont3_malQ_site"]["mean_depth"] == "65.84" and s34["D16_ont3_malQ_site"]["mean_base_qual"] == "29.06"
     assert s34["D16_pb15_malQ_site"]["overlapping_reads"] == "64" and s34["D16_pb15_malQ_site"]["spanning_reads"] == "64"

@@ -3,9 +3,8 @@
 
 Each profile hit (score ratio >= 1.0) of a KO is classed from its gene prediction:
   edge      the gene runs off a contig end (Prodigal partial != 00): an assembly limit;
-  split     the gene is complete at both ends and is one of two adjacent genes on the same
-            strand whose hits to the same KO profile (score ratio >= 0.8) overlap by less than
-            30% of the shorter hit, the rule of the split-prediction screen: an internal split;
+  split     the gene is complete at both ends and is one of the two genes of a split found
+            by the split-prediction screen (scripts/split_screen.py): an internal split;
   intact    otherwise.
 Specifications:
   annotation        a KO is present with any hit (the calls of the module matrix);
@@ -19,6 +18,7 @@ from collections import defaultdict
 from pathlib import Path
 import numpy as np
 from scipy import stats
+from split_screen import split_pairs
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "revision-20261221"
@@ -62,20 +62,11 @@ for r in read("analysis-phase2/metabolism-summary-v1/reference-panels.tsv"):
 assert len(refs) == 26
 genomes = set(refs) | {g for s in refs.values() for g in s}
 
-evidence = [r for r in read("analysis-phase2/metabolism-summary-v1/gene-profile-evidence.tsv")
-            if r["genome"] in genomes and r["ko"] in module_kos]
-by_locus = defaultdict(list)
-for r in evidence:
-    if float(r["ratio"]) >= 0.8:
-        by_locus[r["genome"], r["contig"], r["ko"]].append((int(r["protein"].rsplit("_", 1)[1]), r))
+all_hits = read("analysis-phase2/metabolism-summary-v1/gene-profile-evidence.tsv")
 split = set()
-for (g, c, k), lst in by_locus.items():
-    lst.sort(key=lambda x: x[0])
-    for (i, a), (j, b) in zip(lst, lst[1:]):
-        if j - i == 1 and a["strand"] == b["strand"]:
-            s1, e1, s2, e2 = (int(x) for x in (a["hmm_start"], a["hmm_end"], b["hmm_start"], b["hmm_end"]))
-            if max(0, min(e1, e2) - max(s1, s2)) < 0.3 * min(e1 - s1, e2 - s2):
-                split |= {(g, a["protein"], k), (g, b["protein"], k)}
+for g, k, p1, p2 in split_pairs(all_hits):
+    split |= {(g, p1, k), (g, p2, k)}
+evidence = [r for r in all_hits if r["genome"] in genomes and r["ko"] in module_kos]
 hits = [r for r in evidence if float(r["ratio"]) >= 1.0]
 
 def klass(r):

@@ -1,0 +1,7 @@
+quantity	value
+focal-reference pairs	136
+pairs without a skani alignment at the 15% aligned-fraction floor	53
+panels without any skani alignment	6
+references shared by two panels	5
+pairs whose reference fails the GTDB CheckM2 criterion	17
+blocks of focal lineages (shared reference or GTDB family)	21

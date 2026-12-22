@@ -38,7 +38,7 @@ S31b	analysis-phase2/argon-tests-v1/h5-osmotic-composite-contrasts.tsv	composite
 S32	analysis-phase2/argon-tests-v1/h5-genome-pi-summary.tsv	genome proteome pI summary	18e9408ea2abea3af4d8937703addae2c4b6d2c72afd53ea10160e894240065c
 S32b	analysis-phase2/argon-tests-v1/h5-pi-lineage-summary.tsv	focal lineage pI and core-KO contrast	e97c219bb5958fafc1b32f594b13b2e0a819dd75972ae575fc52e77941694b5c
 S32c	analysis-phase2/argon-tests-v1/h5-pi-regression-models.tsv	lineage-level pI regression model specification	e0c66f86e136d1571b46ed96427a262971b7d52e9b77d24aeff57a6ead8d901d
-S33	analysis-phase2/argon-tests-v1/h6-candidate-split-ko-audit.tsv	KO-level adjacent same-strand split-ORF audit	05dd8975c75373937f6f79bb1f4828c5ad7ba0d5c3fb9e3abab16fc61137a53e
+S33	analysis-phase2/argon-tests-v1/h6-candidate-split-ko-audit.tsv	KO-level adjacent same-strand split-ORF audit	7c69a2bc5f97eae590bbc13aec602470652f6e9c5c5286d88888dee67fe26a55
 S34	analysis-phase2/argon-tests-v1/h6-locus-read-evidence.tsv	locus/platform read-support summary	563fe3bf6ab62b97db1faf74c5490561be9b7b16cac62de250a73de76bc444a3
 S34b	analysis-phase2/argon-tests-v1/h6-locus-pileup-summary.tsv	per-base locus pileup depth and base quality across 315 window positions	8d8b61a44af5035b68a9691c702eafe3cc661681ef6699afbb06fc0eb3de9cd7
 S35	analysis-phase2/argon-tests-v1/h7-stratum-table.tsv	coding scheme/prefix/substrate/LB culture group	05aceadaebcf7e93e950c3db809508944fb2487b27e287f52fa137a3b27c1ce6
@@ -54,3 +54,11 @@ S40	revision-20261020/integrity-summary.tsv	specification and osmotic endpoint	9
 S41	revision-20261020/replicon-features.tsv	Bakta coding sequence on C-27.9 secondary replicon	37ac484940070c329b01111dee6e6b3124e0099c7749a603fbbf9d75936d3b8b
 S42	revision-20261020/malq-sequence-context.tsv	genome and focal sequence context	71c9a90679750105716415ff4290ca8682232caa957dd3a824f878f95aa1f89e
 S43	revision-20261105/osmotic-linkage-census.tsv	genome and contig co-occurrence	ea87dab14f1e21680f49c7fbe3dcb3691177b4c4671568fe896dfdcd44c82cfb
+S44	revision-20261221/coding-integrity-all-modules.tsv	coding-integrity specification and osmotic module	6d87d3ec98d2824adb85e2b96b3e130a2f8c6ce7b07efa3c4a51ecf035632bda
+S45	revision-20261221/coding-integrity-calls-lost.tsv	module call removed by a coding-integrity rule	a7c3bfc37efb015ec156686340e09b35681c1db139d62437d6d9280c6968d0ca
+S46	revision-20261221/module-contrast-block-bootstrap.tsv	osmotic module	efe169c6809ae8d4e85bd4b77ec4e5482f149e4659b38233855b0ff17913ed39
+S47	revision-20261221/reference-panel-structure.tsv	reference-panel quantity	1dd0e028072631f0a79a545479cab1f583e393b61606d88ae0225c9206cae6e5
+S48	revision-20261221/split-screen-reference-only.tsv	KO category split in references only	0f59c0d9817cb83af97c778138830d7c05f3d3843457d3eb722274b7ab13358d
+S49	revision-20261221/competitive_summary.tsv	locus and platform, reads aligned to whole culture assemblies	03602ef729c0479eabfdc032b04f644d82b7a8587fc692fc5e373bef8aed0110
+S50	revision-20261221/competitive_pileup.tsv	genomic position, locus and platform, whole-assembly alignment	1767abeca91f3ac5f0c929e989d6f2e25a92f8a98af5ff13707a60db15c70e8a
+S51	revision-20261221/allele_pileup.tsv	genomic position, locus and platform, single-genome alignment	e7fad688b9c35368a8d23b826cc0566454fc63c60e539e513635dbcf845b8aee
