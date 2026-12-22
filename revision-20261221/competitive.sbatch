@@ -70,6 +70,10 @@ print(p[2], st, st+sum(int(a) for a,o in re.findall(r'(\d+)([MDN=X])',p[5]))-1)"
 echo "$ctg $st $en" > ppgK_region_on_D16_ont.txt
 for r in hifi ont; do
   samtools mpileup -f ref/D16_ont.fa --ff 2308 -q 20 -Q 0 -B -d 0 -r $ctg:$st-$en D16_ont_$r.bam | python3 pile.py ont_ppgK_$r 0 0 > ppgK_on_D16_ont_$r.tsv
+  # reads spanning the gap, carried over from D16_pb.20 by the 1:1 alignment
+  off=$((st - 963600))
+  printf "%s\t%s\t" ont_ppgK_$r D16_ont_$r >> competitive_spanning.tsv
+  samtools view -F 2308 -q 20 D16_ont_$r.bam $ctg:$((964530 + off))-$((964600 + off)) | python3 span.py $((964553 + off)) $((964578 + off)) >> competitive_spanning.tsv
 done
 rm -f a.md5 b.md5 ref/mag.fa ref/mag.fa.fai
 echo DONE

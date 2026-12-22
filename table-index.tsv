@@ -59,6 +59,7 @@ S45	revision-20261221/coding-integrity-calls-lost.tsv	module call removed by a c
 S46	revision-20261221/module-contrast-block-bootstrap.tsv	osmotic module	efe169c6809ae8d4e85bd4b77ec4e5482f149e4659b38233855b0ff17913ed39
 S47	revision-20261221/reference-panel-structure.tsv	reference-panel quantity	1dd0e028072631f0a79a545479cab1f583e393b61606d88ae0225c9206cae6e5
 S48	revision-20261221/split-screen-reference-only.tsv	KO category split in references only	0f59c0d9817cb83af97c778138830d7c05f3d3843457d3eb722274b7ab13358d
-S49	revision-20261221/competitive_summary.tsv	locus and platform, reads aligned to whole culture assemblies	03602ef729c0479eabfdc032b04f644d82b7a8587fc692fc5e373bef8aed0110
+S49	revision-20261221/competitive_summary.tsv	locus and platform, reads aligned to whole culture assemblies	d29f1b7469851a753b8e23dec64463a1f4e62c28f63d1b9af9712501c8a600ff
 S50	revision-20261221/competitive_pileup.tsv	genomic position, locus and platform, whole-assembly alignment	1767abeca91f3ac5f0c929e989d6f2e25a92f8a98af5ff13707a60db15c70e8a
 S51	revision-20261221/allele_pileup.tsv	genomic position, locus and platform, single-genome alignment	e7fad688b9c35368a8d23b826cc0566454fc63c60e539e513635dbcf845b8aee
+S52	revision-20261123/replicon-read-support/replicon_read_support.tsv	read-support measure of the C-27.9 replicon	70d56571b5c0be950f7fa4bc3418467caac6d90505d0b237d9b5b5e1a26fb95f

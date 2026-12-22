@@ -9,11 +9,11 @@ The Rub' al-Khali Pangenome Reference (RAK-PR v1.0.0, frozen at 722 genomes; Lop
 
 ## Contents
 
-1. **`table-index.tsv` and 63 Supporting Tables (`S1`–`S51`)**
-   - All 63 supporting TSV tables are stored both at their exact repository-relative paths (`tables/`, `analysis-20261013/`, `analysis-phase2/`, `revision-20261020/`) for automated script execution and in a flat **`supplementary-tables/`** directory (`S01_...` through `S43_...`) with **`supplementary-tables/MANIFEST.tsv`** for direct browsing.
+1. **`table-index.tsv` and 64 Supporting Tables (`S1`–`S52`)**
+   - All 64 supporting TSV tables are stored both at their exact repository-relative paths (`tables/`, `analysis-20261013/`, `analysis-phase2/`, `revision-20261020/`, `revision-20261123/`, `revision-20261221/`) for automated script execution and in a flat **`supplementary-tables/`** directory (`S01_...` through `S52_...`) with **`supplementary-tables/MANIFEST.tsv`** for direct browsing.
 2. **Primary Verifiers and Figure Generator**
    - `scripts/revise_osmotic_evidence.py`: Recomputes the targeted split-`kdpA` coding-integrity sensitivity (`S39`–`S40`), extracts the complete `C-27.9` secondary-replicon Bakta feature table (`S41`) and `malQ` local sequence contexts (`S42`) from `revision-20261020/sources/`, and verifies all input/output SHA-256 digests (`--check`).
-   - `analysis-phase2/argon-tests-v1/reproduce_h4_h7_tables.py`: Verifies the SHA-256 checksums of all 63 indexed tables in `table-index.tsv` and recomputes the retained-summary assertions, 13 osmotic-module contrasts (`S31`), 4 composite contrasts (`S31b`), 5 lineage-level protein isoelectric-point OLS models (`S32c`), within-stratum substrate Fisher tests (`S36`–`S36b`), and companion-catalogue crosswalk totals (`S38`–`S38c`).
+   - `analysis-phase2/argon-tests-v1/reproduce_h4_h7_tables.py`: Verifies the SHA-256 checksums of all 64 indexed tables in `table-index.tsv` and recomputes the retained-summary assertions, 13 osmotic-module contrasts (`S31`), 4 composite contrasts (`S31b`), 5 lineage-level protein isoelectric-point OLS models (`S32c`), within-stratum substrate Fisher tests (`S36`–`S36b`), and companion-catalogue crosswalk totals (`S38`–`S38c`).
    - `scripts/plot_narrative_figures.py`: Rebuilds all four main figures (`publication-figures/study-recovery.pdf`, `osmotic-repertoires.pdf`, `replicon-organization.pdf`, `coding-integrity.pdf`) and all four supplementary figures (`supplement-span-accounting.pdf`, `supplement-recovery.pdf`, `current-gene-maps-print.pdf`, `platform-concordance-print.pdf`) directly from the indexed tables.
    - `scripts/audit_osmotic_linkage.py`: Recomputes the whole-panel EctABC/KdpABC/ProP linkage census (`S43`, `revision-20261105/osmotic-linkage-census.tsv`) from the frozen KOfam hit tables.
    - `scripts/check_rakpr_concordance.py`: Verifies all 1,036 exported genome records against the frozen 722-genome RAK-PR deposit tables in `rakpr/`.

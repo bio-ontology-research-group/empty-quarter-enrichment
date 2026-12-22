@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify key manuscript quantities and bounds against indexed tables S38-S43.
+"""Verify key manuscript quantities and bounds against indexed tables S33 and S38-S52.
 
 Checks tabular invariants in any repository copy (software bundle or manuscript
 repository), and when manuscript-text.tex / supplementary.tex are present also
@@ -102,7 +102,34 @@ def main():
     assert sum(int(r["all_three_on_one_contig"]) for r in enr_s43) == 3
     assert sum(int(r["all_three_on_one_contig"]) for r in ref_s43) == 1
 
-    # 6. Optional prose assertions when LaTeX manuscript files are present
+    # 6. S33 and S44-S52: split screen, coding-integrity rules, panel structure, read support
+    assert idx["S52"] == span_tsv
+    s33 = load_tsv(idx["S33"])
+    assert len(s33) == 21 and sum(r["is_zero_ref_split"] == "True" for r in s33) == 12
+    assert len(load_tsv(idx["S48"])) == 5
+    s44 = load_tsv(idx["S44"])
+    assert len(s44) == 39 and all(float(r["ci95_lower"]) < 0 < float(r["ci95_upper"]) for r in s44)
+    kdp = {r["specification"]: r for r in s44 if r["module"] == "KdpABC"}
+    assert (kdp["internal"]["mean_difference"], kdp["internal"]["ci95_lower"], kdp["internal"]["ci95_upper"]) == ("-0.03663", "-0.21374", "0.14048")
+    assert (kdp["internal_and_edge"]["mean_difference"], kdp["internal_and_edge"]["ci95_lower"], kdp["internal_and_edge"]["ci95_upper"]) == ("-0.00714", "-0.18465", "0.17036")
+    s45 = load_tsv(idx["S45"])
+    internal = [r for r in s45 if r["specification"] == "internal"]
+    both = [r for r in s45 if r["specification"] == "internal_and_edge"]
+    assert [(r["module"], r["genome"]) for r in internal] == [("KdpABC", "D16_ont.3")]
+    assert len(both) == 11 and sum(r["role"] == "reference" for r in both) == 10
+    assert len(load_tsv(idx["S46"])) == 13
+    s47 = {r["quantity"]: r["value"] for r in load_tsv(idx["S47"])}
+    assert s47["focal-reference pairs"] == "136"
+    assert s47["pairs without a skani alignment at the 15% aligned-fraction floor"] == "53"
+    s49 = {r["locus"]: r for r in load_tsv(idx["S49"])}
+    assert all(r["spanning_reads"] for r in s49.values()), "blank spanning-read count in S49"
+    expected_span = {"pb15_kdpA_hifi": "69", "ont3_kdpA_hifi": "69", "pb15_kdpA_ont": "86", "ont3_kdpA_ont": "86",
+                     "pb15_malQ_hifi": "64", "pb15_malQ_ont": "66", "pb20_ppgK_hifi": "17", "pb20_ppgK_ont": "156"}
+    for locus, n in expected_span.items():
+        assert s49[locus]["spanning_reads"] == n, (locus, s49[locus]["spanning_reads"])
+    assert s49["pb20_ppgK_ont"]["lowest_agreement_reads"] == "134/155"
+
+    # 7. Optional prose assertions when LaTeX manuscript files are present
     ms_tex = ms_dir / "manuscript-text.tex"
     supp_tex = ms_dir / "supplementary.tex"
     prose_checked = False
@@ -114,12 +141,14 @@ def main():
             assert token in ms_txt, f"Expected '{token}' in manuscript-text.tex"
         for forbidden in ("beyond 0.20", "larger than 0.20", "123 were sequenced", "rather than", "makes no plasmid assignment"):
             assert forbidden not in ms_txt, f"Forbidden/stale phrase '{forbidden}' found in manuscript-text.tex"
+        for token in ("all 64 supporting tables", "21 KO categories", "$-0.037$", "136 focal-reference pairs, 53 fell below"):
+            assert token in ms_txt, f"Expected '{token}' in manuscript-text.tex"
         for token in ("17 passing the primary CheckM2 screen", "100-bp steps", "500 bp", "--secondary=no", "82-nt"):
             assert token in supp_txt, f"Expected '{token}' in supplementary.tex"
         for forbidden in ("27 October 2026", "zenodo-submission", "at every position", "formerly designated near-complete"):
             assert forbidden not in supp_txt, f"Forbidden/stale phrase '{forbidden}' found in supplementary.tex"
 
-    scope = "tables S6/S38-S43 + manuscript/supplement prose" if prose_checked else "tables S6/S38-S43"
+    scope = "tables S6/S33/S38-S52 + manuscript/supplement prose" if prose_checked else "tables S6/S33/S38-S52"
     print(
         f"Manuscript-number check passed ({scope}): "
         f"1,036 exported / 520 RAK-PR / 380 strict / 93 reps / D3=17 strict / CO-1=FAILED_ASSEMBLY_LOW_YIELD / "
