@@ -7,7 +7,7 @@
 #SBATCH --output=readsupport.%j.log
 set -euo pipefail
 module load minimap2/2.31 samtools/1.16.1
-D=/ibex/scratch/projects/c2014/EmptyQuarter_Data/processed/sequencing-results/enrichment
+D=${EQ_ENRICHMENT_DATA:?set EQ_ENRICHMENT_DATA to the folder with the per-culture read and assembly folders}
 PB15=$D/D16/pb/assembly/mags/D16_pb.15/D16_pb.15.fa
 PB20=$D/D16/pb/assembly/mags/D16_pb.20/D16_pb.20.fa
 ONT3=$D/D16/ont/assembly/mags/D16_ont.3/D16_ont.3.fa

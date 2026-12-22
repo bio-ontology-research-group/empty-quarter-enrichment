@@ -1,3 +1,0 @@
-specification	endpoint	n_lineages	mean_difference	ci95_lower	ci95_upper	p_t	genomes_changed
-annotation	KdpABC	26	0.00183	-0.19342	0.19708	0.9847	0
-symmetric_kdp_integrity	KdpABC	26	-0.00714	-0.18465	0.17036	0.9346	4

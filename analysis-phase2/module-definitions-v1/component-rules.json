@@ -1,0 +1,90 @@
+{
+  "OtsAB": {
+    "name": "Trehalose synthesis through OtsAB",
+    "definition": "K00697 K01087",
+    "id": "OtsAB",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "TreS": {
+    "name": "Trehalose-maltose interconversion",
+    "definition": "K05343",
+    "id": "TreS",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "KdpABC": {
+    "name": "KdpABC potassium transporter core",
+    "definition": "K01546+K01547+K01548",
+    "id": "KdpABC",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "TrkKtr": {
+    "name": "Trk/Ktr potassium transport components",
+    "definition": "K03498 K03499",
+    "id": "TrkKtr",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "ProU": {
+    "name": "Glycine-betaine/proline ABC transport components",
+    "definition": "K02000+K02001+K02002",
+    "id": "ProU",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "OpuA": {
+    "name": "Osmoprotectant ABC transport components",
+    "definition": "K05845+K05846+K05847",
+    "id": "OpuA",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "ProP": {
+    "name": "Proline/betaine uptake transporter",
+    "definition": "K03762",
+    "id": "ProP",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "BCCT": {
+    "name": "Betaine/carnitine/choline transporter-family nomination",
+    "definition": "K02168,K05020,K03451",
+    "id": "BCCT",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "Proline_reductase_core": {
+    "name": "Proline reductase PrdAB plus maturation PrdDE",
+    "definition": "K10793+K10794+K10795+K10796",
+    "id": "Proline_reductase_core",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "Glycine_reductase_core": {
+    "name": "Glycine reductase components",
+    "definition": "K10670+K10671+K10672+K21576+K21577",
+    "id": "Glycine_reductase_core",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  },
+  "Purple_RC_with_H": {
+    "name": "Purple reaction center L/M/H",
+    "definition": "K08928+K08929+K13991",
+    "id": "Purple_RC_with_H",
+    "source": "Explicit component rule; KO names/thresholds from retained KOfam KO list. Whole-genome nominations; substrate-specific physiology requires validation.",
+    "primary": true,
+    "kind": "component_rule"
+  }
+}

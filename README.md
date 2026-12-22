@@ -47,8 +47,10 @@ uv run python scripts/plot_narrative_figures.py
 
 The cluster scripts in this package read their locations from environment variables. Script checksums recorded in the provenance receipts are those of these path-neutral scripts, so every recorded checksum can be verified against a file in this package.
 
-## Analyses of 21 December 2026 (`revision-20261221/`)
+## Robustness and read-support analyses (`revision-20261221/`)
 
-- `scripts/symmetric_integrity_sensitivity.py`: one coding-integrity rule for KdpABC in every focal and reference genome, a block bootstrap of the 13 module contrasts, and the structure of the reference panels. Outputs: `kdp-symmetric-integrity*.tsv`, `module-contrast-block-bootstrap.tsv`, `reference-panel-structure.tsv`.
-- `readsupport.sbatch`, `pile.py`, `span.py`: base-level read support at the kdpA, malQ and ppgK loci with reads of both platforms on both assemblies of culture D16 (`allele_pileup.tsv`, `spanning.tsv`), and coverage of the C-27 secondary replicon by D13 HiFi reads (`d13hifi_contig261_cov1kb.tsv`). Columns of `allele_pileup.tsv`: label, contig, position, reference base, depth, matching reads, mismatching reads, reads with a deletion, insertion starts, deletion starts, inside the gap (0/1).
+- `scripts/coding_integrity_all_modules.py`: coding-integrity rules (internal splits, genes at contig ends) applied to every focal and reference genome and all 13 osmotic modules, re-evaluated from the module definitions in `analysis-phase2/module-definitions-v1/`. Outputs: `coding-integrity-all-modules.tsv`, `coding-integrity-calls-lost.tsv`, `coding-integrity-hit-classes.tsv`.
+- `scripts/module_contrast_block_bootstrap.py`: block bootstrap of the 13 module contrasts and the structure of the reference panels. Outputs: `module-contrast-block-bootstrap.tsv`, `reference-panel-structure.tsv`.
+- `scripts/split_screen_reference_only.py`: KO categories with a split prediction only in reference genomes (`split-screen-reference-only.tsv`).
+- `readsupport.sbatch`, `competitive.sbatch`, `replicon_vs_public.sbatch`, `pile.py`, `span.py`: cluster jobs for base-level read support at the kdpA, malQ and ppgK loci and at the split predictions of two low-depth genomes, with reads aligned to single genomes and to the whole culture assemblies, and for the comparison of the C-27.9 secondary replicon with the public plasmid CP141945.1. The jobs read the data folder from `EQ_ENRICHMENT_DATA`.
 - `revision-20261105/`: whole-panel linkage census (Table S43).

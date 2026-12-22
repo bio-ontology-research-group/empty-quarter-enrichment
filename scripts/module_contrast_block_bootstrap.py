@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
-"""Two robustness analyses of the 26 focal-versus-reference module contrasts.
+"""Block bootstrap of the 26 focal-versus-reference contrasts of the 13 osmotic modules.
 
-1. Symmetric coding-integrity rule for KdpABC: in every focal and reference genome a Kdp
-   subunit (K01546, K01547, K01548) counts only when a primary profile hit lies on a gene
-   that is complete at both ends (Prodigal partial=00) with profile coverage >= 0.50; the
-   read-validated split kdpA of D16_ont.3 does not count. KdpABC is 1 only with all three.
-2. Block bootstrap of all 13 module contrasts: focal lineages that share a reference
-   genome or a GTDB family form one block; blocks are resampled with replacement.
+Focal lineages that share a reference genome or a GTDB family form one block; blocks are
+resampled with replacement. Also tabulates the structure of the reference panels.
 
 Reads the indexed tables, writes revision-20261221/*.tsv. No arguments.
 """
@@ -18,7 +14,6 @@ from scipy import stats
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "revision-20261221"
-KDP = ("K01546", "K01547", "K01548")
 SEED, NBOOT = 20261221, 10000
 
 def read(p):
@@ -42,30 +37,8 @@ for r in read("analysis-phase2/metabolism-summary-v1/module-matrix.tsv"):
         calls[r["genome"], r["module"]] = int(r["complete_lower"] == "True")
 genomes = set(refs) | {g for s in refs.values() for g in s}
 
-intact = defaultdict(set)   # genome -> Kdp subunits with an intact, covered primary hit
-anyhit = defaultdict(set)
-for r in read("analysis-phase2/metabolism-summary-v1/gene-profile-evidence.tsv"):
-    if r["ko"] in KDP and r["primary"] == "True" and r["genome"] in genomes:
-        anyhit[r["genome"]].add(r["ko"])
-        if "partial=00" in r["prodigal_attributes"] and float(r["hmm_coverage"]) >= 0.50:
-            intact[r["genome"]].add(r["ko"])
-intact["D16_ont.3"].discard("K01546")
-sym = dict(calls); changed = []
-for g in sorted(genomes):
-    if calls[g, "KdpABC"] == 1 and len(intact[g]) < 3:
-        sym[g, "KdpABC"] = 0
-        changed.append({"genome": g, "role": "focal" if g in refs else "reference",
-                        "subunits_without_intact_hit": ";".join(k for k in KDP if k not in intact[g])})
-
 def deltas(c, m):
     return [c[f, m] - np.mean([c[g, m] for g in sorted(refs[f])]) for f in sorted(refs)]
-
-rows = []
-for spec, c in (("annotation", calls), ("symmetric_kdp_integrity", sym)):
-    m, lo, hi, p = describe(deltas(c, "KdpABC"))
-    rows.append({"specification": spec, "endpoint": "KdpABC", "n_lineages": 26,
-                 "mean_difference": f"{m:.5f}", "ci95_lower": f"{lo:.5f}", "ci95_upper": f"{hi:.5f}", "p_t": f"{p:.4f}",
-                 "genomes_changed": sum(1 for g in genomes if c[g, "KdpABC"] != calls[g, "KdpABC"])})
 
 # blocks: shared reference or same GTDB family
 fam = {}
@@ -109,8 +82,7 @@ panel = [{"quantity": "focal-reference pairs", "value": len(pairs)},
          {"quantity": "blocks of focal lineages (shared reference or GTDB family)", "value": len(blocks)}]
 
 OUT.mkdir(exist_ok=True)
-for name, data in (("kdp-symmetric-integrity.tsv", rows), ("kdp-symmetric-integrity-changed-genomes.tsv", changed),
-                   ("module-contrast-block-bootstrap.tsv", boot), ("reference-panel-structure.tsv", panel)):
+for name, data in (("module-contrast-block-bootstrap.tsv", boot), ("reference-panel-structure.tsv", panel)):
     with (OUT / name).open("w", newline="") as h:
         w = csv.DictWriter(h, fieldnames=list(data[0]), delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(data)
     print(name, len(data))

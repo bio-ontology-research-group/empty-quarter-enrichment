@@ -198,7 +198,7 @@ def repertoire():
     ax.set_xlabel("Focal − reference-panel prevalence\nMean and 95% confidence interval")
     from matplotlib.lines import Line2D
     ax.legend(handles=[Line2D([], [], color=BLUE, marker="o", label="Annotation"),
-                       Line2D([], [], color=ORANGE, marker="o", label="Split-kdpA sensitivity")],
+                       Line2D([], [], color=ORANGE, marker="o", label=r"Split-$\mathit{kdpA}$ sensitivity")],
               frameon=False, fontsize=9, loc="upper center",
               bbox_to_anchor=(.5, -.18), ncol=2)
     title(ax, "B", "Panel-matched contrasts")
@@ -293,7 +293,7 @@ def coding():
     fig, axes = plt.subplots(2, 2, figsize=(8.5, 7.5), layout="constrained",
                              gridspec_kw={"height_ratios": [1, 1.5]})
     ax = axes[0, 0]
-    title(ax, "A", "Read-supported split kdpA")
+    title(ax, "A", r"Read-supported split $\mathit{kdpA}$")
     for a, width, label in [(0, 1005, "334 aa"), (1037, 630, "209 aa")]:
         ax.add_patch(FancyArrow(a, .8, width, 0, width=.25,
                                head_width=.45, head_length=65,
@@ -307,7 +307,7 @@ def coding():
     ax.spines["bottom"].set_visible(False)
     ax.spines["left"].set_visible(False)
     ax = axes[0, 1]
-    title(ax, "B", "Supporting split: ppgK")
+    title(ax, "B", r"Supporting split: $\mathit{ppgK}$")
     for a, width, label in [(0, 867, "288 aa"), (893, 612, "203 aa")]:
         ax.add_patch(FancyArrow(a, .8, width, 0, width=.25,
                                head_width=.45, head_length=60,
@@ -315,13 +315,13 @@ def coding():
         ax.text(a+width/2, 1.2, label, ha="center", fontsize=11)
     ax.annotate("26-bp gap", (880, .65), (880, -.1), ha="center",
                 arrowprops={"arrowstyle": "-", "color": GREY})
-    ax.text(0, -.7, "Demequina sediminis\n17 HiFi reads span the junction window", linespacing=1.7)
+    ax.text(0, -.7, "$\\mathit{Demequina\\ sediminis}$\n17 HiFi reads span the junction window", linespacing=1.7)
     ax.set(xlim=(-40, 1610), ylim=(-1.1, 1.7), yticks=[], xticks=[])
     ax.spines["bottom"].set_visible(False)
     ax.spines["left"].set_visible(False)
     pileup = table("S34b")
     ax = axes[1, 0]
-    title(ax, "C", "Base qualities across the kdpA gap")
+    title(ax, "C", r"Base qualities across the $\mathit{kdpA}$ gap")
     for locus, origin, color, label in [
             ("D16_pb15_kdpA_gap", 1819866, BLUE, "HiFi: 69 spanning reads"),
             ("D16_ont3_kdpA_gap", 1194182, ORANGE, "ONT: 87 spanning reads")]:
@@ -334,7 +334,7 @@ def coding():
            ylabel="Mean Phred base quality", ylim=(0, 45))
     ax.legend(frameon=False, fontsize=8, loc="lower left")
     ax = axes[1, 1]
-    title(ax, "D", "Platform-associated malQ insertion")
+    title(ax, "D", r"Platform-associated $\mathit{malQ}$ insertion")
     for locus, origin, color, label in [
             ("D16_pb15_malQ_site", 2627235, BLUE, "HiFi: intact 528-aa CDS"),
             ("D16_ont3_malQ_site", 2001554, ORANGE, "ONT: split coding prediction")]:
@@ -502,7 +502,7 @@ def supplementary():
     ax1.set_ylim(0, 106)
     ax1.set_yticks([0, 20, 40, 60, 80, 100])
     ax1.set_ylabel("Exact protein sequence match in paired bin (%)")
-    title(ax1, "A", "Pooled amino-acid concordance (S14)")
+    title(ax1, "A", "Pooled amino-acid concordance")
     ax1.legend(loc="lower right", frameon=True, facecolor="white", edgecolor="#cbd5e1", fontsize=8.2)
 
     rng = np.random.default_rng(42)

@@ -1,0 +1,24 @@
+{
+ "source_bam": "15_C-21.bam (C-21 ONT reads aligned to the C-21 assembly)",
+ "source_bam_bytes": 2842418533,
+ "source_bam_sha256": "ddd4d23b18b55790a2d661c75fc7f55114b984f7f08a49c2fd263eee744d4e79",
+ "source_bai_sha256": "015aba19e34ea64e2285b83527d6fdebc8a0a6ee8053529642e1b900ad78bb32",
+ "subset_bam_sha256": "f2d3bc3184fc6f23de2597212cded94892be12d3a623d8d5803dafc3bf12a2cf",
+ "source_reference_matches_pinned_genome": true,
+ "contig": "contig_98",
+ "region": [
+  2451785,
+  2457119
+ ],
+ "junction_window": [
+  2453350,
+  2453800
+ ],
+ "filters": "Primary nonduplicate/non-QC-fail alignments, MAPQ>=20, baseQ>=20; deletion-depth excludes baseQ filter because deleted base has no base quality",
+ "counts": {
+  "all_region_alignments": 68,
+  "primary_MAPQ20_spanning_junction_window": 48
+ },
+ "spanning_distinct_read_names": 48,
+ "script_sha256": "10584c55b07a4694eafdd2d3b3f597683b35d4e29ac15ef8173ad6c6d21daf7f"
+}
