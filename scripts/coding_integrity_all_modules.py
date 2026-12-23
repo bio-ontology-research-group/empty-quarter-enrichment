@@ -104,8 +104,12 @@ for s in SPECS:
             changed += [{"specification": s, "module": m, "genome": g, "role": "focal" if g in refs else "reference"} for g in lost]
 hit_rows = [{"role": role, **{c: counts[role][c] for c in ("intact", "edge", "split")}} for role in ("focal", "reference")]
 
+def_rows = [{"definition": k, "kind": "component rule" if v.get("kind") == "component_rule" else "KEGG module",
+             "name": v["name"], "osmotic_system": "yes" if k in modules else "no", "ko_definition": v["definition"].strip()}
+            for k, v in defs.items()]
+
 for name, data in (("coding-integrity-all-modules.tsv", rows), ("coding-integrity-calls-lost.tsv", changed),
-                   ("coding-integrity-hit-classes.tsv", hit_rows)):
+                   ("coding-integrity-hit-classes.tsv", hit_rows), ("tested-definitions.tsv", def_rows)):
     with (OUT / name).open("w", newline="") as h:
         w = csv.DictWriter(h, fieldnames=list(data[0]), delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(data)
     print(name, len(data))

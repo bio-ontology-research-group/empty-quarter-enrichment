@@ -407,11 +407,11 @@ def supplementary():
     fig, axs = plt.subplots(3, 1, figsize=(8.8, 6.4), layout="constrained")
     panel_specs = [
         ("CAMFNPGI_12077", "D26_ont.1",
-         "A   Bacillus_A paranthracis (D26_ont.1): kdpFABC and adjacent two-component kdpDE locus"),
+         r"A   $\mathit{Bacillus\ paranthracis}$ (D26_ont.1): $\mathit{kdpFABC}$ and adjacent two-component $\mathit{kdpDE}$ locus"),
         ("DMGMFDBL_06656", "D23_ont.3",
-         "B   Prescottella sp. (D23_ont.3 / MO-5.3): betaine/choline transport and betAB locus"),
+         r"B   $\mathit{Prescottella}$ sp. (D23_ont.3 / MO-5.3): betaine/choline transport and $\mathit{betAB}$ locus"),
         ("EALMDBLB_01913", "D13_ont.29",
-         "C   Chromohalobacter israelensis (D13_ont.29): trehalose biosynthesis (otsAB) neighborhood"),
+         r"C   $\mathit{Chromohalobacter\ israelensis}$ (D13_ont.29): trehalose biosynthesis ($\mathit{otsAB}$) neighborhood"),
     ]
     for ax, (candidate, g, ptitle) in zip(axs, panel_specs):
         rows_p = [

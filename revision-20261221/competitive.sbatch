@@ -31,7 +31,7 @@ map D16_ont_hifi D16_ont $D/D16/pb/fastq/D16_pb.fastq.gz   map-hifi
 map D16_ont_ont  D16_ont $D/D16/ont/fastq/D16_ont.fastq.gz map-ont
 map D13_ont_hifi D13_ont $D/D13/pb/fastq/D13_pb.fastq.gz   map-hifi
 map D13_ont_ont  D13_ont $D/D13/ont/fastq/D13_ont.fastq.gz map-ont
-: > competitive_pileup.tsv; : > competitive_spanning.tsv
+printf 'locus\tcontig\tposition\tassembly_base\tdepth\treads_matching\treads_mismatching\treads_deleted\treads_with_insertion_after\treads_with_deletion_after\tin_gap\n' > competitive_pileup.tsv; : > competitive_spanning.tsv
 locus () { # label bam ref contig rs re gs ge
   samtools mpileup -f ref/$3.fa --ff 2308 -q 20 -Q 0 -B -d 0 -r $4:$5-$6 $2.bam | python3 pile.py $1 $7 $8 >> competitive_pileup.tsv
   printf "%s\t%s\t" $1 $2 >> competitive_spanning.tsv
@@ -50,7 +50,6 @@ for r in hifi ont; do
   done <<LOCI
 ont15_K01007 contig_107 1805584 1805562
 ont15_K01958 contig_107 1569522 1569467
-ont15_K17226 contig_107 1106060 1106092
 ont17_K01682 contig_100 584501 584498
 ont17_K00600 contig_246 199714 200006
 ont17_K01689 contig_246 147081 147168
@@ -70,6 +69,8 @@ print(p[2], st, st+sum(int(a) for a,o in re.findall(r'(\d+)([MDN=X])',p[5]))-1)"
 echo "$ctg $st $en" > ppgK_region_on_D16_ont.txt
 for r in hifi ont; do
   samtools mpileup -f ref/D16_ont.fa --ff 2308 -q 20 -Q 0 -B -d 0 -r $ctg:$st-$en D16_ont_$r.bam | python3 pile.py ont_ppgK_$r 0 0 > ppgK_on_D16_ont_$r.tsv
+  # junction window of the region, added to the per-position table
+  awk -F'\t' -v OFS='\t' -v lo=$((st + 930)) -v hi=$((st + 1000)) -v g0=$((st + 953)) -v g1=$((st + 978)) '$3 >= lo && $3 <= hi {$11 = ($3 >= g0 && $3 <= g1); print}' ppgK_on_D16_ont_$r.tsv >> competitive_pileup.tsv
   # reads spanning the gap, carried over from D16_pb.20 by the 1:1 alignment
   off=$((st - 963600))
   printf "%s\t%s\t" ont_ppgK_$r D16_ont_$r >> competitive_spanning.tsv

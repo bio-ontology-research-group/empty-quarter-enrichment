@@ -5,7 +5,6 @@ ont3_malQ_hifi	D16_ont_hifi	64	64
 pb20_ppgK_hifi	D16_pb_hifi	19	17
 ont15_K01007_hifi	D13_ont_hifi	3	3
 ont15_K01958_hifi	D13_ont_hifi	4	4
-ont15_K17226_hifi	D13_ont_hifi	4	4
 ont17_K01682_hifi	D13_ont_hifi	3	3
 ont17_K00600_hifi	D13_ont_hifi	6	6
 ont17_K01689_hifi	D13_ont_hifi	0	0
@@ -20,7 +19,6 @@ ont3_malQ_ont	D16_ont_ont	67	66
 pb20_ppgK_ont	D16_pb_ont	157	156
 ont15_K01007_ont	D13_ont_ont	5	4
 ont15_K01958_ont	D13_ont_ont	4	4
-ont15_K17226_ont	D13_ont_ont	17	16
 ont17_K01682_ont	D13_ont_ont	10	10
 ont17_K00600_ont	D13_ont_ont	10	8
 ont17_K01689_ont	D13_ont_ont	6	6

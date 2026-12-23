@@ -17,8 +17,9 @@ print('reads_spanning_circular_junction_pm2kb\t%d'%spanning(r-2000,r+2000))
 # original coordinates of the solute region: kdpF start to ectA end taken from Table S41 window 84,000-137,000
 a,b=84000+r,137000+r
 print('min_depth_kdp_to_ect_interval\t%d'%mindepth(a,b))
-print('min_reads_spanning_any_5kb_window_in_interval\t%d'%min(spanning(p,p+5000) for p in range(a,b-5000,500)))
-print('min_reads_spanning_any_10kb_window_in_interval\t%d'%min(spanning(p,p+10000) for p in range(a,b-10000,500)))
+print('min_reads_spanning_any_5kb_window_in_interval\t%d'%min(spanning(p,p+5000) for p in range(a,b-5000+1,500)))
+print('min_reads_spanning_any_10kb_window_in_interval\t%d'%min(spanning(p,p+10000) for p in range(a,b-10000+1,500)))
 longest=max((e-s for s,e,_,_ in iv if e>a and s<b),default=0)
 print('longest_alignment_overlapping_interval\t%d'%longest)
 print('reads_spanning_whole_interval\t%d'%spanning(a,b))
+print('longest_alignment_spanning_whole_interval\t%d'%max((e-s for s,e,_,_ in iv if s<=a and e>=b),default=0))

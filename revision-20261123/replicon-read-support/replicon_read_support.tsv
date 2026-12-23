@@ -10,3 +10,4 @@ min_reads_spanning_any_5kb_window_in_interval	6
 min_reads_spanning_any_10kb_window_in_interval	4
 longest_alignment_overlapping_interval	89508
 reads_spanning_whole_interval	1
+longest_alignment_spanning_whole_interval	89508

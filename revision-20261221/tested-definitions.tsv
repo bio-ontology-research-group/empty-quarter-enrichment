@@ -1,0 +1,52 @@
+definition	kind	name	osmotic_system	ko_definition
+M00001	KEGG module	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate	no	(K00844,K12407,K00845,K25026,K00886,K08074,K00918) (K01810,K06859,K13810,K15916) (K00850,K16370,K21071,K24182,K00918) (K01623,K01624,K11645,K16305,K16306) K01803 (((K00134,K00150) K00927),K11389) (K01834,K15633,K15634,K15635) (K01689,K27394) (K00873,K12406)
+M00004	KEGG module	Pentose phosphate pathway (Pentose phosphate cycle)	no	(K13937,((K00036,K19243) (K01057,K07404))) K00033 K01783 (K01807,K01808) K00615 ((K00616 (K01810,K06859,K15916)),K13810)
+M00006	KEGG module	Pentose phosphate pathway, oxidative phase, glucose-6P => ribulose-5P	no	(K13937,((K00036,K19243) (K01057,K07404))) K00033
+M00008	KEGG module	Entner-Doudoroff pathway, glucose-6P => glyceraldehyde-3P + pyruvate	no	K00036 (K01057,K07404) K01690 K01625
+M00009	KEGG module	Citrate cycle (TCA cycle, Krebs cycle)	no	(K01647,K05942,K01659) (K01681,K27802,K01682) (K00031,K00030) (((K00164+K00658,K01616)+K00382),(K00174+K00175-K00177-K00176)) (K01902+K01903,K01899+K01900,K18118) ((K00234+K00235+K00236+(K00237,K25801)),(K00239+K00240+K00241-(K00242,K18859,K18860)),(K00244+K00245+K00246-K00247)) (K01676,K01679,K01677+K01678) (K00026,K00025,K00024,K00116)
+M00012	KEGG module	Glyoxylate cycle	no	(K01647,K01659) (K01681,K27802,K01682) K01637 (K01638,K19282) (K00026,K00025,K00024)
+M00015	KEGG module	Proline biosynthesis, glutamate => proline	no	((K00931 K00147),K12657) K00286
+M00018	KEGG module	Threonine biosynthesis, aspartate => homoserine => threonine	no	(K00928,K12524,K12525,K12526) K00133 (K00003,K12524,K12525) (K00872,K02204,K02203) K01733
+M00027	KEGG module	GABA (gamma-Aminobutyrate) shunt	no	K01580 (K13524,K07250,K00823,K16871) (K00135,K00139,K17761)
+M00033	KEGG module	Ectoine biosynthesis, aspartate => ectoine	yes	K00928 K00133 K00836 K06718 K06720
+M00036	KEGG module	Leucine degradation, leucine => acetoacetate + acetyl-CoA	no	K00826 ((K00166+K00167,K11381)+K09699+K00382) (K00253,K00249) (K01968+K01969) (K05607,K13766) K01640
+M00150	KEGG module	Fumarate reductase, prokaryotes	no	K00244+K00245+K00246+K00247
+M00165	KEGG module	Reductive pentose phosphate cycle (Calvin cycle)	no	(K00855,K28462) (K01601-K01602) K00927 (K05298,K00150,K00134) K01803 (K01623,K01624) (K03841,K02446,K11532,K01086) K00615 (K01100,K11532,K01086) (K01807,K01808) K01783
+M00173	KEGG module	Reductive citrate cycle (Arnon-Buchanan cycle)	no	(K00169+K00170+K00171+K00172,K03737,K28726+K28727+K28729+K28728) (((K01007,K01006) K01595),K01959+K01960,K01958) K00024 (K01676,K01679,K01677+K01678) (K00239+K00240-K00241-K00242,K18556+K18557+K18558+K18559+K18560) (K01902+K01903) (K00174+K00175-K00177-K00176) K00031 (K27802,K01682) (K15230+K15231,(K15232+K15233 K15234))
+M00175	KEGG module	Nitrogen fixation, nitrogen => ammonia	no	(K02588+K02586+K02591-K00531),(K22896+K22897+K22898+K22899)
+M00176	KEGG module	Assimilatory sulfate reduction, sulfate => H2S	no	(K00958+K00860,K00955+K00957,K00956+K00957+K00860) K00390 (K00380+K00381,K00392)
+M00307	KEGG module	Pyruvate oxidation, pyruvate => acetyl-CoA	no	((K00163,K00161+K00162)+K00627+K00382-K13997),(K00169+K00170+K00171+(K00172,K00189)),K03737,(K28726+K28727+K28729+K28728),K21682
+M00377	KEGG module	Reductive acetyl-CoA pathway (Wood-Ljungdahl pathway)	no	K00198 (K05299-K15022,K22015+K25123+K25124) K01938 K01491-K01500 K00297-K25007-K25008 K15023 K14138+K00197+K00194
+M00529	KEGG module	Denitrification, nitrate => nitrogen	no	((K00370+K00371+K00374),(K02567+K02568)) (K00368,K15864) (K04561+K02305) K00376
+M00530	KEGG module	Dissimilatory nitrate reduction, nitrate => ammonia	no	((K00370+K00371+K00374),(K02567+K02568)) ((K00362+K00363),(K03385+K15876))
+M00531	KEGG module	Assimilatory nitrate reduction, nitrate => ammonia	no	(K00367,K10534,(K00372-K00360)) (K00366,K17877,(K26139+K26138),K00361)
+M00540	KEGG module	Benzoate degradation, cyclohexanecarboxylic acid =>pimeloyl-CoA	no	K04116 K04117 K07534 K07535 K07536
+M00541	KEGG module	Benzoyl-CoA degradation, benzoyl-CoA => 3-hydroxypimeloyl-CoA	no	((K04112+K04113+K04114+K04115),(K19515+K19516)) K07537 K07538 K07539
+M00551	KEGG module	Benzoate degradation, benzoate => catechol / methylbenzoate => methylcatechol	no	K05549+K05550+K05784 K05783
+M00555	KEGG module	Betaine biosynthesis, choline => betaine	yes	(K17755,((K00108,K11440,K00499) (K00130,K14085)))
+M00565	KEGG module	Trehalose biosynthesis, D-glucose-1P => trehalose	yes	K00975 K00703 (K00700,K16149) K01214 K06044 K01236
+M00568	KEGG module	Catechol ortho-cleavage, catechol => 3-oxoadipate	no	K03381 K01856 K03464 (K01055,K14727)
+M00569	KEGG module	Catechol meta-cleavage, catechol => acetyl-CoA / 4-methylcatechol => propanoyl-CoA	no	(K00446,K07104) ((K10217 K01821 K01617),K10216) (K18364,K02554) (K18365,K01666) (K18366,K04073)
+M00579	KEGG module	Phosphate acetyltransferase-acetate kinase pathway, acetyl-CoA => acetate	no	(K00625,K13788,K15024) K00925
+M00595	KEGG module	Sulfur oxidation, SOX system, thiosulfate => sulfate	no	K17222+K17223+K17224-K17225-K22622+K17226+K17227
+M00596	KEGG module	Dissimilatory sulfate reduction, sulfate => H2S	no	K00958 (K00394+K00395) (K11180+K11181-K27196) (K27187+K27188+K27189+K27190+K27191)
+M00597	KEGG module	Anoxygenic photosystem II	no	K08928+K08929
+M00612	KEGG module	Anoxygenic photosynthesis in purple bacteria	no	M00597 M00165
+M00631	KEGG module	Galacturonate degradation, bacteria, galacturonate => pyruvate + glyceraldehyde-3P	no	K01812 K00041 (K01685,(K16849+K16850)) K00874 (K01625,K17463)
+M00741	KEGG module	Propanoyl-CoA metabolism, propanoyl-CoA => succinyl-CoA	no	((K01965+K01966),(K11263+(K18472,(K27094+K27095),(K19312+K22568))),(K01964+K15036+K15037)) K05606 (K01847,(K01848+K01849))
+M00854	KEGG module	Glycogen biosynthesis, glucose-1P => glycogen/starch	no	(K00963 ((K00693+K00750),K16150,K16153,K13679,K20812)),(K00975 (K00703,K13679,K20812)) (K00700,K16149)
+M00855	KEGG module	Glycogen degradation, glycogen => glucose-6P	no	(K00688,K16153) (K01196,((K00705,K22451) (K02438,K01200))) (K15779,K01835,K15778)
+M00878	KEGG module	Phenylacetate degradation, phenylaxetate => acetyl-CoA/succinyl-CoA	no	K01912 K02609+K02610+K02611+K02612+K02613 K15866 K02618 K02615 K01692 K00074
+M00919	KEGG module	Ectoine degradation, ectoine => aspartate	yes	K15783 K15784 K15785 K15786
+M00975	KEGG module	Betaine degradation, bacteria, betaine => pyruvate	yes	K00479+K21832 (((K00309,K00315) (K00301,(K00302+K00303+K00304+K00305))),(K21833+K21834+K25960+K25961)) K00600 (K01752,K01754)
+OtsAB	component rule	Trehalose synthesis through OtsAB	yes	K00697 K01087
+TreS	component rule	Trehalose-maltose interconversion	yes	K05343
+KdpABC	component rule	KdpABC potassium transporter core	yes	K01546+K01547+K01548
+TrkKtr	component rule	Trk/Ktr potassium transport components	yes	K03498 K03499
+ProU	component rule	Glycine-betaine/proline ABC transport components	yes	K02000+K02001+K02002
+OpuA	component rule	Osmoprotectant ABC transport components	yes	K05845+K05846+K05847
+ProP	component rule	Proline/betaine uptake transporter	yes	K03762
+BCCT	component rule	Betaine/carnitine/choline transporter-family nomination	yes	K02168,K05020,K03451
+Proline_reductase_core	component rule	Proline reductase PrdAB plus maturation PrdDE	no	K10793+K10794+K10795+K10796
+Glycine_reductase_core	component rule	Glycine reductase components	no	K10670+K10671+K10672+K21576+K21577
+Purple_RC_with_H	component rule	Purple reaction center L/M/H	no	K08928+K08929+K13991

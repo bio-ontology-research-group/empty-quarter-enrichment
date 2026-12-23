@@ -1,3 +1,4 @@
+locus	contig	position	assembly_base	depth	reads_matching	reads_mismatching	reads_deleted	reads_with_insertion_after	reads_with_deletion_after	in_gap
 pb15_kdpA_hifi	contig_156	1819840	G	68	68	0	0	0	0	0
 pb15_kdpA_hifi	contig_156	1819841	C	68	68	0	0	0	0	0
 pb15_kdpA_hifi	contig_156	1819842	G	68	68	0	0	0	0	0

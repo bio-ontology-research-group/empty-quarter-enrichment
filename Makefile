@@ -1,9 +1,9 @@
 # Enrichment paper: rebuild the statistics, the figures and the checks from the result tables.
 #
-#   make            recompute the tests from the 55 indexed tables, rebuild the 8 figures, run all checks (minutes)
+#   make            recompute the tests from the 65 indexed tables, rebuild the 8 figures, run all checks (minutes)
 #   make upstream   NOT AVAILABLE as one chain; prints what it would have to do
 #
-# State (24 Nov 2026). `make` is run_all_checks.sh and is tested. The steps from the genomes to the 55 tables
+# State (22 Dec 2026). `make` is run_all_checks.sh and is tested. The steps from the genomes to the 65 tables
 # were run as separate jobs during the study; their scripts are archived in analysis-20261013/scripts,
 # analysis-phase2/scripts and analysis-phase2/argon-tests-v1/scripts, but they were written for the folders of
 # those runs and no script runs them in order. A forward chain has to be written from the Methods:

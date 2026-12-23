@@ -79,7 +79,7 @@ def main():
     # PHASE 1: SHA-256 CHECKSUM MANIFEST VERIFICATION
     # =========================================================================
     idx_rows = load_tsv(root / "table-index.tsv")
-    assert len(idx_rows) == 64, f"Expected 64 rows in table-index.tsv, got {len(idx_rows)}"
+    assert len(idx_rows) == 65, f"Expected 65 rows in table-index.tsv, got {len(idx_rows)}"
     for r in idx_rows:
         p = root / r["path"]
         assert p.exists(), f"Missing indexed file: {p}"

@@ -24,7 +24,7 @@ map ont3_ont  $ONT3 $ONT  map-ont
 map ont3_hifi $ONT3 $HIFI map-hifi
 map pb20_hifi $PB20 $HIFI map-hifi
 map pb20_ont  $PB20 $ONT  map-ont
-: > allele_pileup.tsv; : > spanning.tsv
+printf 'locus\tcontig\tposition\tassembly_base\tdepth\treads_matching\treads_mismatching\treads_deleted\treads_with_insertion_after\treads_with_deletion_after\tin_gap\n' > allele_pileup.tsv; : > spanning.tsv
 locus () { # label bam ref contig rs re gs ge
   samtools mpileup -f $3 --ff 2308 -q 20 -Q 0 -B -d 0 -r $4:$5-$6 $2.bam | python3 pile.py $1 $7 $8 >> allele_pileup.tsv
   printf "%s\t%s\t" $1 $2 >> spanning.tsv

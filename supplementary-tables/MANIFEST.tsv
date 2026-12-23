@@ -1,4 +1,4 @@
-table_id	zenodo_filename	indexed_relative_path	unit	sha256
+table_id	flat_filename	indexed_relative_path	unit	sha256
 S1	supplementary-tables/S01_historical-candidates-reconciled.tsv	analysis-20261013/catalog-audit-v2/historical-candidates-reconciled.tsv	historical candidate entry	9d7c2623ce2b62c9e8700e12db35c358fb9ad86b32524b6610e3f988f168023d
 S2	supplementary-tables/S02_historical-family-input-units.tsv	analysis-20261013/catalog-audit-v2/historical-family-input-units.tsv	historical family	7b6fed69014a542610409821c955e787c1d6af6db60b793d1eebec524669d973
 S3	supplementary-tables/S03_rna-summary.tsv	tables/rna-summary.tsv	historical genome bin	d5fab3c07c72e57543946957f9091a1628ef1ed75e8369b0065dfc4d32fe63fd
@@ -59,7 +59,8 @@ S45	supplementary-tables/S45_coding-integrity-calls-lost.tsv	revision-20261221/c
 S46	supplementary-tables/S46_module-contrast-block-bootstrap.tsv	revision-20261221/module-contrast-block-bootstrap.tsv	osmotic module	efe169c6809ae8d4e85bd4b77ec4e5482f149e4659b38233855b0ff17913ed39
 S47	supplementary-tables/S47_reference-panel-structure.tsv	revision-20261221/reference-panel-structure.tsv	reference-panel quantity	1dd0e028072631f0a79a545479cab1f583e393b61606d88ae0225c9206cae6e5
 S48	supplementary-tables/S48_split-screen-reference-only.tsv	revision-20261221/split-screen-reference-only.tsv	KO category split in references only	0f59c0d9817cb83af97c778138830d7c05f3d3843457d3eb722274b7ab13358d
-S49	supplementary-tables/S49_competitive_summary.tsv	revision-20261221/competitive_summary.tsv	locus and platform, reads aligned to whole culture assemblies	d29f1b7469851a753b8e23dec64463a1f4e62c28f63d1b9af9712501c8a600ff
-S50	supplementary-tables/S50_competitive_pileup.tsv	revision-20261221/competitive_pileup.tsv	genomic position, locus and platform, whole-assembly alignment	1767abeca91f3ac5f0c929e989d6f2e25a92f8a98af5ff13707a60db15c70e8a
-S51	supplementary-tables/S51_allele_pileup.tsv	revision-20261221/allele_pileup.tsv	genomic position, locus and platform, single-genome alignment	e7fad688b9c35368a8d23b826cc0566454fc63c60e539e513635dbcf845b8aee
-S52	supplementary-tables/S52_replicon_read_support.tsv	revision-20261123/replicon-read-support/replicon_read_support.tsv	read-support measure of the C-27.9 replicon	70d56571b5c0be950f7fa4bc3418467caac6d90505d0b237d9b5b5e1a26fb95f
+S49	supplementary-tables/S49_competitive_summary.tsv	revision-20261221/competitive_summary.tsv	locus and platform, reads aligned to whole culture assemblies	a755258d3efdd16a175bb53d2df6880dd59ed7f4ffc00e15bfc9b58d943bd12a
+S50	supplementary-tables/S50_competitive_pileup.tsv	revision-20261221/competitive_pileup.tsv	genomic position, locus and platform, whole-assembly alignment	c6158c1bba94ff30aa367af4b2bd63cc3be0c4e3bcf6238f2fffceaf58cd75e1
+S51	supplementary-tables/S51_allele_pileup.tsv	revision-20261221/allele_pileup.tsv	genomic position, locus and platform, single-genome alignment	92f7cc0955b12ad690f4c8f163a67e76f4cd7cbe720e29e1bb216c661de7899f
+S52	supplementary-tables/S52_replicon_read_support.tsv	revision-20261123/replicon-read-support/replicon_read_support.tsv	read-support measure of the C-27.9 replicon	b85e0d0fa9d0fff86c034a87a76d30249d153fdfa30a8359982570a93e96b776
+S53	supplementary-tables/S53_tested-definitions.tsv	revision-20261221/tested-definitions.tsv	tested module or component definition	b4bdb1f674abf56943b98bb364d5862a33bc455bc7901ffa8ee7134356dd45b8

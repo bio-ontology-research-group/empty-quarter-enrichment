@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify key manuscript quantities and bounds against indexed tables S33 and S38-S52.
+"""Verify key manuscript quantities and bounds against indexed tables S33 and S38-S53.
 
 Checks tabular invariants in any repository copy (software bundle or manuscript
 repository), and when manuscript-text.tex / supplementary.tex are present also
@@ -129,6 +129,15 @@ def main():
         assert s49[locus]["spanning_reads"] == n, (locus, s49[locus]["spanning_reads"])
     assert s49["pb20_ppgK_ont"]["lowest_agreement_reads"] == "134/155"
 
+    s53 = load_tsv(idx["S53"])
+    assert len(s53) == 51 and sum(r["osmotic_system"] == "yes" for r in s53) == 13
+    for t in ("S50", "S51"):
+        assert idx[t].open().readline().startswith("locus\tcontig\tposition"), f"{t} lacks its header"
+    assert {r["locus"] for r in load_tsv(idx["S50"])} >= set(s49), "S49 locus missing from S50"
+    s51 = load_tsv(idx["S51"])
+    assert len(s51) == 670 and len({r["locus"] for r in s51}) == 10, "S51 incomplete"
+    assert all(len(load_tsv(p)) > 0 for p in idx.values()), "indexed table without data rows"
+
     # 7. Optional prose assertions when LaTeX manuscript files are present
     ms_tex = ms_dir / "manuscript-text.tex"
     supp_tex = ms_dir / "supplementary.tex"
@@ -141,14 +150,14 @@ def main():
             assert token in ms_txt, f"Expected '{token}' in manuscript-text.tex"
         for forbidden in ("beyond 0.20", "larger than 0.20", "123 were sequenced", "rather than", "makes no plasmid assignment"):
             assert forbidden not in ms_txt, f"Forbidden/stale phrase '{forbidden}' found in manuscript-text.tex"
-        for token in ("all 64 supporting tables", "21 KO categories", "$-0.037$", "136 focal-reference pairs, 53 fell below"):
+        for token in ("all 65 supporting tables", "21 KO categories", "$-0.037$", "136 focal-reference pairs, 53 fell below"):
             assert token in ms_txt, f"Expected '{token}' in manuscript-text.tex"
         for token in ("17 passing the primary CheckM2 screen", "100-bp steps", "500 bp", "--secondary=no", "82-nt"):
             assert token in supp_txt, f"Expected '{token}' in supplementary.tex"
         for forbidden in ("27 October 2026", "zenodo-submission", "at every position", "formerly designated near-complete"):
             assert forbidden not in supp_txt, f"Forbidden/stale phrase '{forbidden}' found in supplementary.tex"
 
-    scope = "tables S6/S33/S38-S52 + manuscript/supplement prose" if prose_checked else "tables S6/S33/S38-S52"
+    scope = "tables S6/S33/S38-S53 + manuscript/supplement prose" if prose_checked else "tables S6/S33/S38-S53"
     print(
         f"Manuscript-number check passed ({scope}): "
         f"1,036 exported / 520 RAK-PR / 380 strict / 93 reps / D3=17 strict / CO-1=FAILED_ASSEMBLY_LOW_YIELD / "
